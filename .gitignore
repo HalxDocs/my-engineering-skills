@@ -1,0 +1,34 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node (docs tooling, if added later)
+node_modules/
+npm-debug.log*
+
+# Local configuration and secrets - never commit
+.env
+.env.*
+*.local
+secrets/
+
+# Installer state in agent directories is outside this repo; local dry-run output
+.install-preview/
