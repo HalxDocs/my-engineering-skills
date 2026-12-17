@@ -1,5 +1,5 @@
 ---
-name: mysql
+name: mysql-operations
 description: Operate MySQL/InnoDB well - sql_mode, utf8mb4, index prefixes, gap locks, online DDL, replication, backups, and grants.
 license: MIT
 metadata:

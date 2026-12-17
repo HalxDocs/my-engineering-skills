@@ -1719,8 +1719,8 @@
       "last_reviewed": "2026-12-17"
     },
     {
-      "id": "mysql",
-      "name": "mysql",
+      "id": "mysql-operations",
+      "name": "mysql-operations",
       "description": "Operate MySQL/InnoDB well - sql_mode, utf8mb4, index prefixes, gap locks, online DDL, replication, backups, and grants.",
       "category": "databases",
       "subcategory": "mysql",
