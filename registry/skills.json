@@ -1333,6 +1333,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "go-grpc",
+      "name": "go-grpc",
+      "description": "Build Go gRPC services - contract-first protos, interceptors, deadlines, status mapping, streaming, mTLS, and bufconn tests.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-grpc",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "grpc",
+        "protobuf",
+        "api",
+        "interceptors",
+        "streaming",
+        "mtls",
+        "bufconn"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://grpc.io/docs/languages/go/",
+        "https://protobuf.dev/programming-guides/",
+        "https://connectrpc.com/docs/go/getting-started/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "go-http-services",
       "name": "go-http-services",
       "description": "Build production Go HTTP services - routing, middleware, timeouts, graceful shutdown, security, and tests.",
@@ -1365,6 +1400,42 @@
         "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-production-operations",
+      "name": "go-production-operations",
+      "description": "Run Go in production - static builds and provenance, GOMAXPROCS/GOMEMLIMIT, GC behaviour, health checks, shutdown, pprof, and incident dumps.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-production-operations",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "production",
+        "runtime",
+        "gomaxprocs",
+        "gomemlimit",
+        "gc",
+        "pprof",
+        "observability",
+        "deployment"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/doc/gc-guide",
+        "https://pkg.go.dev/runtime/debug",
+        "https://go.dev/doc/diagnostics"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "go-profiling",
