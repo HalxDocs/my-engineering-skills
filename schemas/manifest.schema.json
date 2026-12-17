@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HalxDocs/my-engineering-skills/schemas/manifest.schema.json",
+  "title": "Halx Engineering Skills registry manifest",
+  "description": "Machine-readable registry generated from validated SKILL.md files by scripts/build_registry.py. Do not edit registry/skills.json by hand.",
+  "type": "object",
+  "required": ["schema_version", "library", "skills"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1" },
+    "library": {
+      "type": "object",
+      "required": ["name", "version", "license"],
+      "properties": {
+        "name": { "const": "halx-engineering-skills" },
+        "version": { "type": "string" },
+        "license": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "skills": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/skillEntry" }
+    }
+  },
+  "$defs": {
+    "skillEntry": {
+      "type": "object",
+      "required": [
+        "id", "name", "description", "category", "path",
+        "version", "maturity", "agents", "files"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "subcategory": { "type": ["string", "null"] },
+        "path": { "type": "string", "pattern": "^skills/" },
+        "version": { "type": "string" },
+        "maturity": { "enum": ["draft", "reviewed", "stable", "deprecated"] },
+        "language": { "type": ["string", "null"] },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "agents": { "type": "array", "items": { "type": "string" } },
+        "files": { "type": "array", "items": { "type": "string" } },
+        "references": { "type": "array", "items": { "type": "string" } },
+        "last_reviewed": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}

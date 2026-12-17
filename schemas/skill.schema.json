@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HalxDocs/my-engineering-skills/schemas/skill.schema.json",
+  "title": "Halx Engineering Skill frontmatter",
+  "description": "Portable Agent Skills frontmatter plus the optional halx metadata namespace. Extra top-level fields are permitted so agent-specific extensions (for example Hermes Agent or OpenCode) remain portable.",
+  "type": "object",
+  "required": ["name", "description"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Skill identifier. Must match the containing directory name."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 1024,
+      "description": "Activation description: what the skill does and when an agent should load it."
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX license identifier, e.g. MIT."
+    },
+    "compatibility": {
+      "type": "string",
+      "description": "Agent environments this skill is known to work with."
+    },
+    "allowed-tools": {
+      "type": ["string", "array"],
+      "items": { "type": "string" },
+      "description": "Optional Agent Skills field restricting tool use."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+([-+][0-9A-Za-z.-]+)?$",
+      "description": "Top-level version field used by some agents (e.g. Hermes Agent)."
+    },
+    "author": { "type": "string" },
+    "platforms": {
+      "type": "array",
+      "items": { "enum": ["linux", "macos", "windows"] },
+      "description": "Optional OS restriction (Hermes Agent). Omit to load everywhere."
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Extension namespace. Keys should be namespaced (halx, hermes, opencode).",
+      "properties": {
+        "halx": { "$ref": "#/$defs/halxMetadata" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "halxMetadata": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Must equal the first path segment under skills/."
+        },
+        "subcategory": {
+          "type": "string",
+          "description": "Must equal the grouping path segments between the category and the skill directory, joined by '/'."
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "maturity": {
+          "enum": ["draft", "reviewed", "stable", "deprecated"]
+        },
+        "language": { "type": "string" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true
+        },
+        "agents": {
+          "type": "array",
+          "items": { "enum": ["opencode", "hermes", "agent-skills"] },
+          "uniqueItems": true
+        },
+        "last_reviewed": {
+          "type": "string",
+          "format": "date"
+        },
+        "references": {
+          "type": "array",
+          "items": { "type": "string", "format": "uri" },
+          "description": "Authoritative external sources for this skill."
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}
