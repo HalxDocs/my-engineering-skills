@@ -198,6 +198,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "go-cli",
+      "name": "go-cli",
+      "description": "Build Go command-line tools that compose - exit codes, streams, config precedence, signals, testable run(), and safe defaults.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-cli",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "cli",
+        "command-line",
+        "flags",
+        "configuration",
+        "signals",
+        "goreleaser"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://pkg.go.dev/flag",
+        "https://clig.dev/",
+        "https://github.com/spf13/cobra"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "go-concurrency",
       "name": "go-concurrency",
       "description": "Design, review, and debug concurrent Go - goroutine lifetimes, channels, context, locks, backpressure, and shutdown.",
@@ -229,6 +263,40 @@
         "https://go.dev/blog/pipelines",
         "https://pkg.go.dev/golang.org/x/sync/errgroup",
         "https://go.dev/ref/mem"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-database",
+      "name": "go-database",
+      "description": "Access databases safely from Go - pooling, context, transactions, retries, migrations, testing, and SQL pitfalls.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-database",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "database",
+        "sql",
+        "postgres",
+        "transactions",
+        "connection-pool",
+        "migrations"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://pkg.go.dev/database/sql",
+        "https://github.com/jackc/pgx",
+        "https://go.dev/doc/database/"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -328,6 +396,77 @@
         "https://pkg.go.dev/net/http",
         "https://go.dev/blog/routing-enhancements",
         "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-profiling",
+      "name": "go-profiling",
+      "description": "Measure before optimizing Go - pprof (CPU, heap, goroutine, mutex, block), benchmarks with benchstat, and go tool trace.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-profiling",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "profiling",
+        "pprof",
+        "benchmarking",
+        "performance",
+        "allocations",
+        "escape-analysis"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/blog/pprof",
+        "https://pkg.go.dev/runtime/pprof",
+        "https://pkg.go.dev/golang.org/x/perf/cmd/benchstat",
+        "https://go.dev/doc/diagnostics"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-security",
+      "name": "go-security",
+      "description": "Harden Go code - input validation, injection prevention, authn/authz, crypto, secrets, SSRF, file paths, and dependencies.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-security",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "security",
+        "injection",
+        "authentication",
+        "cryptography",
+        "ssrf",
+        "path-traversal",
+        "supply-chain"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/doc/security/",
+        "https://go.dev/doc/security/best-practices",
+        "https://owasp.org/www-project-top-ten/",
+        "https://pkg.go.dev/os#Root"
       ],
       "last_reviewed": "2026-12-16"
     },

@@ -47,12 +47,12 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**15 skill(s) across 2 domain(s).**
+**19 skill(s) across 2 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
 | Engineering Foundations (`engineering-foundations`) | 10 |
-| Programming Languages (`programming-languages`) | 5 |
+| Programming Languages (`programming-languages`) | 9 |
 
 Browse the full catalogue in [docs/SKILL_CATALOG.md](docs/SKILL_CATALOG.md) or filter the machine-readable [registry/skills.json](registry/skills.json).
 <!-- catalog:end -->
