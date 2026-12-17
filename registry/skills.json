@@ -828,6 +828,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "distributed-caching",
+      "name": "distributed-caching",
+      "description": "Cache across many nodes - L1/L2 topologies, invalidation races, stampedes, hot keys, cluster failover, and cache-down behaviour.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/distributed-caching",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "caching",
+        "redis",
+        "invalidation",
+        "stampede",
+        "hot-key",
+        "consistency"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
+        "https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/",
+        "https://github.com/dgraph-io/ristretto"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "distributed-systems-fundamentals",
       "name": "distributed-systems-fundamentals",
       "description": "Reason about distributed systems - partial failure, timeouts, duplicates, clocks, consistency, and safety vs liveness.",
@@ -893,6 +927,40 @@
         "https://temporal.io/blog/what-is-durable-execution"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "durable-execution",
+      "name": "durable-execution",
+      "description": "Run long multi-step processes reliably - deterministic workflows, retried activities, durable timers, signals, compensation, versioning, and replay tests.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/durable-execution",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "durable-execution",
+        "workflows",
+        "temporal",
+        "orchestration",
+        "saga",
+        "determinism"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.temporal.io/",
+        "https://temporal.io/blog/what-is-durable-execution",
+        "https://docs.restate.dev/"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "dynamodb",
