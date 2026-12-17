@@ -198,3 +198,26 @@ Escalate to the service owner when the fix requires a design change, to the DBA 
 - Schedule a capacity review if growth caused it.
 - Share the pattern with other teams.
 - Re-check the metric in a week to confirm the improvement persists.
+
+## Failure Modes and Anti-Patterns
+
+- **Optimizing without a baseline** - no way to prove improvement.
+- **Guessing** instead of profiling.
+- **Optimizing a function that is 2% of the time.**
+- **Benchmarking with `-race`, on a loaded laptop, or with a single run.**
+- **Changing several things at once.**
+- **Keeping a change because it "feels faster".**
+- **Profiling only the app** while the database or a dependency is the bottleneck.
+- **Load-testing production** without coordination.
+- **Caching to hide a bad query** without an invalidation plan.
+- **Reporting averages** instead of percentiles.
+- **Removing validation or locks** to gain speed.
+
+## Security Considerations
+
+- Profiles, traces, and heap dumps can contain secrets, tokens, and PII: treat them as sensitive, do not commit them, and restrict access.
+- Profiling endpoints (`pprof`) exposed publicly are an information leak and a DoS vector - admin-only.
+- `EXPLAIN ANALYZE` executes the statement: wrap writes in a rolled-back transaction or use a replica.
+- Load tests against production can cause an outage - coordinate, cap, and monitor.
+- An optimization must never remove input validation, authorization checks, locks, or resource bounds.
+- Benchmark environments often hold production data - protect them accordingly.

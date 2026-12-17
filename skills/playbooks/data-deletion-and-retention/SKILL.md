@@ -187,3 +187,28 @@ Escalate to counsel for ambiguous legal obligations, holds, or regulatory deadli
 - Add the store to the retention automation if it was manual.
 - Review aggregate/derived data for re-identification risk.
 - Re-test the backup strategy in the next restore drill.
+
+## Failure Modes and Anti-Patterns
+
+- **Deleting only the primary database row** while replicas, caches, search, logs, warehouse, and backups retain the data.
+- **Soft-deleting forever.**
+- **No data map**, so "done" cannot be verified.
+- **No identity verification** or deleting the wrong tenant.
+- **No dry-run**, hitting unexpected cascades.
+- **Promising backup deletion the architecture cannot deliver.**
+- **Missing a legal hold.**
+- **No audit record.**
+- **Re-identifiable aggregates** left behind.
+- **PII in deletion-job logs.**
+- **Third-party processors forgotten.**
+- **Restoring a backup later** and resurrecting the data.
+
+## Security Considerations
+
+- Deletion tooling has enormous destructive power: least privilege, MFA, explicit approval, and audit logging.
+- Verify the requester's identity - a stolen account requesting deletion is an attack on data integrity and availability.
+- Audit records must contain the minimum personal data and be retained per policy.
+- Legal holds must be enforceable and tamper-resistant.
+- Backups that still contain the data for a window must remain encrypted and access-controlled.
+- Never log the deleted content, only identifiers and counts.
+- Coordinate with on-call and backup owners so a restore does not undo the deletion.
