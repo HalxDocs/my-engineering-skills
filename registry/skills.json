@@ -77,6 +77,38 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "architecture-review",
+      "name": "architecture-review",
+      "description": "Review a design or existing architecture - requirements fit, boundaries, failure modes, security, cost, and a recorded decision.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/architecture-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "architecture",
+        "design-review",
+        "adr",
+        "technical-decision",
+        "system-design"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+        "https://www.infoq.com/articles/architecture-reviews/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "authentication-and-sessions",
       "name": "authentication-and-sessions",
       "description": "Authenticate users and services safely - passwords, passkeys, sessions, cookies, JWTs, OAuth/OIDC, and revocation.",
@@ -452,6 +484,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "database-migration",
+      "name": "database-migration",
+      "description": "Change production data safely - expand/contract, batched backfills, lock analysis, tested rollback, and zero-downtime cutover.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/database-migration",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "database",
+        "migration",
+        "schema-change",
+        "backfill",
+        "zero-downtime",
+        "rollback"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/sql-altertable.html",
+        "https://github.com/github/gh-ost",
+        "https://martinfowler.com/bliki/ParallelChange.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "debugging-mastery",
       "name": "debugging-mastery",
       "description": "Find root causes with evidence - reproduce, minimize, instrument, bisect, hypothesize, fix, and prove the fix.",
@@ -481,6 +547,41 @@
         "https://git-scm.com/docs/git-bisect",
         "https://go.dev/blog/pprof",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Debugging"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "disaster-recovery",
+      "name": "disaster-recovery",
+      "description": "Recover from region, cluster, or data loss - declare, protect remaining data, choose failover or restore, verify integrity, and reconcile.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/disaster-recovery",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "disaster-recovery",
+        "backup",
+        "restore",
+        "failover",
+        "rto",
+        "rpo",
+        "region-loss",
+        "corruption"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/continuous-archiving.html",
+        "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html"
       ],
       "last_reviewed": "2026-12-16"
     },
