@@ -7,6 +7,40 @@
   },
   "skills": [
     {
+      "id": "alerting-and-on-call",
+      "name": "alerting-and-on-call",
+      "description": "Design alerts and on-call that people can sustain - symptom-based paging, burn rates, runbooks, escalation, and postmortems.",
+      "category": "devops-sre",
+      "subcategory": null,
+      "path": "skills/devops-sre/alerting-and-on-call",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "sre",
+        "alerting",
+        "on-call",
+        "incident-response",
+        "runbooks",
+        "paging",
+        "postmortem"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://sre.google/workbook/alerting-on-slos/",
+        "https://response.pagerduty.com/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "authentication-and-sessions",
       "name": "authentication-and-sessions",
       "description": "Authenticate users and services safely - passwords, passkeys, sessions, cookies, JWTs, OAuth/OIDC, and revocation.",
@@ -994,6 +1028,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "observability-and-telemetry",
+      "name": "observability-and-telemetry",
+      "description": "Instrument systems to answer real questions - metrics, logs, traces, OpenTelemetry, sampling, cardinality, and correlation.",
+      "category": "observability",
+      "subcategory": null,
+      "path": "skills/observability/observability-and-telemetry",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "observability",
+        "metrics",
+        "logging",
+        "tracing",
+        "opentelemetry",
+        "cardinality",
+        "sampling",
+        "dashboards"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://opentelemetry.io/docs/",
+        "https://sre.google/sre-book/monitoring-distributed-systems/",
+        "https://www.brendangregg.com/usemethod.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "partitioning-and-sharding",
       "name": "partitioning-and-sharding",
       "description": "Split data across shards safely - choose keys, avoid hot spots, route requests, rebalance, and keep correctness during movement.",
@@ -1232,6 +1301,40 @@
         "https://martinfowler.com/bliki/MonolithFirst.html",
         "https://microservices.io/patterns/decomposition/decompose-by-business-capability.html",
         "https://www.infoq.com/articles/seven-uservices-antipatterns/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "slo-and-error-budgets",
+      "name": "slo-and-error-budgets",
+      "description": "Define and use SLIs, SLOs, SLAs, and error budgets - user-centric targets, windows, burn rates, and release policy.",
+      "category": "devops-sre",
+      "subcategory": null,
+      "path": "skills/devops-sre/slo-and-error-budgets",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "sre",
+        "slo",
+        "sli",
+        "sla",
+        "error-budget",
+        "reliability",
+        "burn-rate"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/workbook/implementing-slos/",
+        "https://sre.google/sre-book/service-level-objectives/",
+        "https://sre.google/workbook/alerting-on-slos/"
       ],
       "last_reviewed": "2026-12-16"
     },
