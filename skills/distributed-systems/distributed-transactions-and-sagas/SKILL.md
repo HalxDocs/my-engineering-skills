@@ -60,7 +60,7 @@ Key truths:
 - **2PC blocks** on coordinator failure and holds locks during prepare - it can reduce availability and cause outages.
 - **Compensation is not rollback**: a refund is not a void, an email cannot be unsent, and inventory released may have been sold.
 
-## Saga Design
+## Workflow: Saga Design
 
 ### 1. Model the state machine
 
