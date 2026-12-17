@@ -102,6 +102,42 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "consensus-and-leader-election",
+      "name": "consensus-and-leader-election",
+      "description": "Use consensus systems safely - quorums, leases, fencing tokens, split-brain, and leader failover that cannot corrupt data.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/consensus-and-leader-election",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "consensus",
+        "raft",
+        "paxos",
+        "leader-election",
+        "leases",
+        "fencing",
+        "etcd",
+        "zookeeper"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://raft.github.io/",
+        "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
+        "https://etcd.io/docs/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "consistency-models",
       "name": "consistency-models",
       "description": "Choose the right consistency contract per operation - linearizable, causal, session guarantees, or eventual - and test it.",
@@ -674,6 +710,42 @@
         "https://stripe.com/docs/api/idempotent_requests",
         "https://microservices.io/patterns/data/transactional-outbox.html",
         "https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "messaging-patterns",
+      "name": "messaging-patterns",
+      "description": "Pick and implement messaging patterns - queues, pub/sub, logs, outbox, inbox, sagas, DLQ - with explicit semantics.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/messaging-patterns",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "messaging",
+        "queues",
+        "pub-sub",
+        "outbox",
+        "saga",
+        "kafka",
+        "sqs",
+        "event-driven"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.enterpriseintegrationpatterns.com/",
+        "https://microservices.io/patterns/",
+        "https://kafka.apache.org/documentation/"
       ],
       "last_reviewed": "2026-12-16"
     },
