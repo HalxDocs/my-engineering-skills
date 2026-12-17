@@ -349,6 +349,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "container-security",
+      "name": "container-security",
+      "description": "Build and run containers safely - minimal non-root images, no secrets in layers, dropped capabilities, scanning, and signing.",
+      "category": "cloud-infrastructure",
+      "subcategory": null,
+      "path": "skills/cloud-infrastructure/container-security",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "containers",
+        "docker",
+        "kubernetes",
+        "security",
+        "images",
+        "non-root",
+        "capabilities",
+        "supply-chain"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.docker.com/build/building/best-practices/",
+        "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+        "https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "context-engineering",
       "name": "context-engineering",
       "description": "Curate the context an AI agent needs - task briefs, repo maps, constraints, examples, and handoffs - within a budget.",
@@ -1370,6 +1405,42 @@
         "https://sre.google/workbook/implementing-slos/",
         "https://sre.google/sre-book/service-level-objectives/",
         "https://sre.google/workbook/alerting-on-slos/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "supply-chain-security",
+      "name": "supply-chain-security",
+      "description": "Trust what you build and ship - dependency review, lockfiles, SBOM, provenance, signing, CI hardening, and compromise response.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/supply-chain-security",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "supply-chain",
+        "dependencies",
+        "sbom",
+        "slsa",
+        "sigstore",
+        "ci-cd",
+        "lockfiles"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://slsa.dev/",
+        "https://openssf.org/",
+        "https://docs.sigstore.dev/",
+        "https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html"
       ],
       "last_reviewed": "2026-12-16"
     },
