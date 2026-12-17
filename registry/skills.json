@@ -2379,7 +2379,7 @@
         "queries",
         "joins",
         "window-functions",
-        null,
+        "null-handling",
         "performance",
         "injection"
       ],

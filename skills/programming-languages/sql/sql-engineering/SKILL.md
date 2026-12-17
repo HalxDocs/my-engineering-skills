@@ -9,7 +9,7 @@ metadata:
     version: 0.1.0
     maturity: reviewed
     language: sql
-    tags: [sql, database, queries, joins, window-functions, null, performance, injection]
+    tags: [sql, database, queries, joins, window-functions, null-handling, performance, injection]
     last_reviewed: "2026-12-16"
     references:
       - https://www.postgresql.org/docs/current/queries.html

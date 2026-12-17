@@ -45,6 +45,15 @@ When not to use:
 - Security requirements: secret management, rotation.
 - Volume and retry budget.
 
+## Workflow
+
+1. Define the event catalogue, payload schema, and versioning rules.
+2. If you produce webhooks: sign the raw body, set retry/backoff limits, dead-letter, and expose delivery logs and replay.
+3. If you consume webhooks: verify the signature over raw bytes with timestamp tolerance, persist the event quickly, acknowledge, then process asynchronously.
+4. Make processing idempotent and reconcile against the provider when events are missed.
+5. Operate: alerts for signature failures and backlog, retention for replay, authorized replay, and secret rotation.
+6. Test tampering, duplicates, retries, ordering, and replay before launch.
+
 ## Producer Design (you send)
 
 ```text
