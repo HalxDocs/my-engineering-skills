@@ -960,6 +960,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "engineering-strategy",
+      "name": "engineering-strategy",
+      "description": "Turn business goals into technical direction - diagnosis, ranked priorities, bets with kill criteria, sequencing, and quarterly review.",
+      "category": "engineering-leadership",
+      "subcategory": null,
+      "path": "skills/engineering-leadership/engineering-strategy",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "leadership",
+        "strategy",
+        "roadmap",
+        "planning",
+        "prioritization",
+        "platform",
+        "build-vs-buy",
+        "metrics"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.oreilly.com/library/view/technology-strategy-patterns/9781492055488/",
+        "https://staffeng.com/guides/technical-direction",
+        "https://martinfowler.com/articles/patterns-of-scaling/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "engineering-workflow",
       "name": "engineering-workflow",
       "description": "Run an engineering task end-to-end with evidence - clarify, investigate, plan, implement, verify, review, and report.",
@@ -1614,6 +1649,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "linux-systems",
+      "name": "linux-systems",
+      "description": "Operate and troubleshoot Linux - processes and signals, disk and memory, load and I/O, networking, systemd, permissions, and hardening.",
+      "category": "devops-sre",
+      "subcategory": null,
+      "path": "skills/devops-sre/linux-systems",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "linux",
+        "operations",
+        "troubleshooting",
+        "systemd",
+        "processes",
+        "networking",
+        "permissions",
+        "ssh"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://man7.org/linux/man-pages/",
+        "https://wiki.archlinux.org/title/System_maintenance",
+        "https://www.kernel.org/doc/html/latest/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "llm-application-engineering",
       "name": "llm-application-engineering",
       "description": "Build LLM features that are reliable and evaluated - structured output, RAG, guardrails, caching, cost, and regression tests.",
@@ -1650,6 +1720,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "llm-evaluation",
+      "name": "llm-evaluation",
+      "description": "Measure LLM systems - task metrics, stratified golden sets, calibrated judges, statistics, CI gates, and online monitoring.",
+      "category": "ai-ml-engineering",
+      "subcategory": null,
+      "path": "skills/ai-ml-engineering/llm-evaluation",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "llm",
+        "evaluation",
+        "evals",
+        "llm-as-judge",
+        "regression",
+        "benchmarks",
+        "agents"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/llm-evaluators/",
+        "https://github.com/openai/evals"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "major-version-upgrade",
       "name": "major-version-upgrade",
       "description": "Upgrade a runtime, framework, or database major version safely - breaking-change inventory, test hardening, staged rollout, rollback, and deprecation cleanup.",
@@ -1681,6 +1786,40 @@
         "https://kubernetes.io/releases/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "mcp-architecture",
+      "name": "mcp-architecture",
+      "description": "Design and use Model Context Protocol servers and clients safely - tools, resources, prompts, transports, auth, and trust boundaries.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/mcp-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "mcp",
+        "model-context-protocol",
+        "tools",
+        "agents",
+        "json-rpc",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://modelcontextprotocol.io/",
+        "https://spec.modelcontextprotocol.io/",
+        "https://modelcontextprotocol.io/docs/concepts/architecture"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "messaging-patterns",
