@@ -267,6 +267,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "go-config-logging",
+      "name": "go-config-logging",
+      "description": "Configure and observe Go services - typed config precedence, fail-fast validation, slog structure, redaction, and correlation.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-config-logging",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "configuration",
+        "logging",
+        "slog",
+        "observability",
+        "twelve-factor",
+        "secrets"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://12factor.net/config",
+        "https://pkg.go.dev/log/slog",
+        "https://go.dev/blog/slog"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "go-database",
       "name": "go-database",
       "description": "Access databases safely from Go - pooling, context, transactions, retries, migrations, testing, and SQL pitfalls.",
@@ -502,6 +536,42 @@
         "https://go.dev/doc/fuzz/",
         "https://go.dev/blog/subtests",
         "https://pkg.go.dev/testing"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-worker-queues",
+      "name": "go-worker-queues",
+      "description": "Build reliable Go queue consumers - delivery semantics, acks, retries, idempotency, dead letters, and graceful drain.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-worker-queues",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "queues",
+        "workers",
+        "background-jobs",
+        "idempotency",
+        "retries",
+        "dead-letter",
+        "kafka",
+        "sqs"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/sql-select.html#SQL-FOR-UPDATE-SHARE",
+        "https://microservices.io/patterns/data/transactional-outbox.html",
+        "https://go.dev/blog/context"
       ],
       "last_reviewed": "2026-12-16"
     },
