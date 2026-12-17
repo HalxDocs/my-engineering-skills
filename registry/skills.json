@@ -317,6 +317,42 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "cloud-infrastructure-review",
+      "name": "cloud-infrastructure-review",
+      "description": "Review a cloud account or architecture - identity, network exposure, data protection, logging, resilience, cost, and IaC drift.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/cloud-infrastructure-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "cloud",
+        "aws",
+        "gcp",
+        "azure",
+        "iam",
+        "security",
+        "cost",
+        "infrastructure"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+        "https://cloud.google.com/architecture/framework",
+        "https://learn.microsoft.com/en-us/azure/well-architected/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "code-review",
       "name": "code-review",
       "description": "Review a change for correctness, security, operability, tests, and maintainability - with actionable, prioritized comments.",
@@ -1617,6 +1653,38 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "post-incident-review",
+      "name": "post-incident-review",
+      "description": "Turn an incident into verified improvements - evidence-based timeline, contributing factors, owned actions, review meeting, and closure.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/post-incident-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "postmortem",
+        "incident-review",
+        "blameless",
+        "action-items",
+        "learning"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/sre-book/postmortem-culture/",
+        "https://www.etsy.com/codeascraft/blameless-postmortems/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "postgresql-core",
       "name": "postgresql-core",
       "description": "Operate PostgreSQL well - schema types, constraints, indexes, vacuum, connections, locks, backups, roles, and monitoring.",
@@ -2095,6 +2163,39 @@
         "https://martinfowler.com/bliki/MonolithFirst.html",
         "https://microservices.io/patterns/decomposition/decompose-by-business-capability.html",
         "https://www.infoq.com/articles/seven-uservices-antipatterns/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "service-decommissioning",
+      "name": "service-decommissioning",
+      "description": "Retire a service safely - find every consumer, migrate or redirect, honor retention and contracts, revoke credentials, remove infra, and prevent DNS takeover.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/service-decommissioning",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "decommissioning",
+        "deprecation",
+        "data-retention",
+        "dns",
+        "cleanup",
+        "cost"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/410",
+        "https://owasp.org/www-community/attacks/Subdomain_takeover"
       ],
       "last_reviewed": "2026-12-16"
     },
