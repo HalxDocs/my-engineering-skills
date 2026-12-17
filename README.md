@@ -47,7 +47,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**71 skill(s) across 16 domain(s).**
+**74 skill(s) across 16 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
@@ -64,7 +64,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 | Engineering Leadership (`engineering-leadership`) | 1 |
 | Frontend Engineering (`frontend-engineering`) | 1 |
 | Observability (`observability`) | 1 |
-| Playbooks (`playbooks`) | 12 |
+| Playbooks (`playbooks`) | 15 |
 | Programming Languages (`programming-languages`) | 13 |
 | Security Engineering (`security-engineering`) | 4 |
 

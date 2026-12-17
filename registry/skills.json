@@ -77,6 +77,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "api-security-review",
+      "name": "api-security-review",
+      "description": "Review an API for security - endpoint inventory, object-level authz, injection, rate limits, token handling, and findings with retests.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/api-security-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "security",
+        "api",
+        "owasp-api-top-10",
+        "authorization",
+        "review",
+        "penetration-test"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://owasp.org/API-Security/editions/2023/en/0x11-t10/",
+        "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "architecture-review",
       "name": "architecture-review",
       "description": "Review a design or existing architecture - requirements fit, boundaries, failure modes, security, cost, and a recorded decision.",
@@ -1483,6 +1516,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "on-call-onboarding",
+      "name": "on-call-onboarding",
+      "description": "Bring an engineer onto on-call safely - access checklist, shadowing, reverse shadow, readiness assessment, and sustainable rotation.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/on-call-onboarding",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "on-call",
+        "onboarding",
+        "pager",
+        "incident-response",
+        "mentorship",
+        "burnout"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/workbook/on-call/",
+        "https://response.pagerduty.com/oncall/being_oncall/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "partitioning-and-sharding",
       "name": "partitioning-and-sharding",
       "description": "Split data across shards safely - choose keys, avoid hot spots, route requests, rebalance, and keep correctness during movement.",
@@ -2297,6 +2363,42 @@
         "https://martinfowler.com/articles/practical-test-pyramid.html",
         "https://kentcdodds.com/blog/write-tests",
         "https://go.dev/doc/fuzz/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "third-party-integration-review",
+      "name": "third-party-integration-review",
+      "description": "Vet a vendor, SDK, or webhook integration - data flows, security posture, reliability, contract terms, exit plan, and runbook.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/third-party-integration-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "vendor",
+        "integration",
+        "third-party",
+        "security",
+        "privacy",
+        "webhooks",
+        "sdk",
+        "dpa"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html",
+        "https://cloud.google.com/security/compliance",
+        "https://www.nist.gov/cyberframework"
       ],
       "last_reviewed": "2026-12-16"
     },
