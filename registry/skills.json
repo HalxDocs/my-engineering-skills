@@ -2364,6 +2364,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "sql-engineering",
+      "name": "sql-engineering",
+      "description": "Write correct, efficient SQL - NULL logic, joins, aggregation, window functions, pagination, portability, and injection safety.",
+      "category": "programming-languages",
+      "subcategory": "sql",
+      "path": "skills/programming-languages/sql/sql-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "sql",
+      "tags": [
+        "sql",
+        "database",
+        "queries",
+        "joins",
+        "window-functions",
+        null,
+        "performance",
+        "injection"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/queries.html",
+        "https://use-the-index-luke.com/",
+        "https://modern-sql.com/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "supply-chain-security",
       "name": "supply-chain-security",
       "description": "Trust what you build and ship - dependency review, lockfiles, SBOM, provenance, signing, CI hardening, and compromise response.",
@@ -2527,6 +2562,41 @@
         "https://staffeng.com/",
         "https://www.oreilly.com/library/view/the-managers-path/9781491973882/",
         "https://rework.withgoogle.com/print/guides/5721312655835136/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "technical-writing",
+      "name": "technical-writing",
+      "description": "Write docs engineers actually use - know the reader's task, structure by doc type, verify commands, and maintain accuracy.",
+      "category": "technical-writing",
+      "subcategory": null,
+      "path": "skills/technical-writing/technical-writing",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "writing",
+        "documentation",
+        "readme",
+        "how-to",
+        "adr",
+        "runbook",
+        "style",
+        "editing"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://diataxis.fr/",
+        "https://developers.google.com/style",
+        "https://www.writethedocs.org/guide/"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -2736,6 +2806,40 @@
         "https://owasp.org/Top10/",
         "https://owasp.org/API-Security/editions/2023/en/0x11-t10/",
         "https://cheatsheetseries.owasp.org/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "webhooks-and-integrations",
+      "name": "webhooks-and-integrations",
+      "description": "Design and consume webhooks safely - signed payloads, retries, idempotency, replay, dead letters, and consumer verification.",
+      "category": "api-engineering",
+      "subcategory": null,
+      "path": "skills/api-engineering/webhooks-and-integrations",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "api",
+        "webhooks",
+        "integrations",
+        "hmac",
+        "idempotency",
+        "retries",
+        "events"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+        "https://stripe.com/docs/webhooks",
+        "https://www.standardwebhooks.com/"
       ],
       "last_reviewed": "2026-12-16"
     }
