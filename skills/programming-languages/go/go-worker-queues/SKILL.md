@@ -73,14 +73,23 @@ Rule: match the tool to the durability and ordering you need - not the other way
 
 ```json
 {
-  "id": "evt_01J...",          // stable idempotency key
+  "id": "evt_01J...",
   "type": "email.send",
-  "version": 2,                // schema version
-  "attempt": 1,                // set by the broker/consumer, not the producer
+  "version": 2,
+  "attempt": 1,
   "created_at": "2026-12-16T10:00:00Z",
-  "payload": { "to": "...", "template": "..." }
+  "payload": { "to": "user@example.com", "template": "welcome" }
 }
 ```
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Stable idempotency key across retries and redeliveries |
+| `type` | Handler routing key |
+| `version` | Payload schema version |
+| `attempt` | Set by the broker/consumer, not the producer |
+| `created_at` | Producer timestamp (UTC) |
+| `payload` | Immutable, validated, size-bounded data |
 
 Rules: immutable payload, versioned schema with backward-compatible decoding, idempotency key stable across retries, no secrets in the payload, size bounded.
 
