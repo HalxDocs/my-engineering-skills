@@ -2818,6 +2818,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "skills-engineering",
+      "name": "skills-engineering",
+      "description": "Design, write, validate, and maintain agent skills - activation descriptions, progressive disclosure, evals, portability, and review.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/skills-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "agents",
+        "skills",
+        "authoring",
+        "progressive-disclosure",
+        "evals",
+        "portability"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://agentskills.io/",
+        "https://opencode.ai/docs/skills/",
+        "https://hermesagent.com/docs/developer-guide/creating-skills"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "slo-and-error-budgets",
       "name": "slo-and-error-budgets",
       "description": "Define and use SLIs, SLOs, SLAs, and error budgets - user-centric targets, windows, burn rates, and release policy.",

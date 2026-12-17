@@ -47,11 +47,11 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**99 skill(s) across 19 domain(s).**
+**100 skill(s) across 19 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
-| Agent Engineering (`agent-engineering`) | 4 |
+| Agent Engineering (`agent-engineering`) | 5 |
 | Ai Ml Engineering (`ai-ml-engineering`) | 5 |
 | Api Engineering (`api-engineering`) | 2 |
 | Backend Engineering (`backend-engineering`) | 5 |
