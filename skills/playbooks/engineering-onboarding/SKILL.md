@@ -166,3 +166,12 @@ Escalate to the manager if access is missing for days, if the buddy is unavailab
 ## Security Considerations
 
 Provision least-privilege access deliberately, and deprovision on exit/transfer (access reviews). Secrets must never be shared between people; each engineer uses their own identity. Train on data handling, secure coding, incident reporting, and the code of conduct before granting broad production access. Onboarding docs must not contain real credentials - only references to the secret manager. Background checks and compliance training are company policy, not engineering process.
+
+## Verification
+
+- Access checklist items were used successfully by the newcomer.
+- The README setup was followed verbatim, and gaps were fixed in the docs.
+- A real change was shipped in week 1 and a feature owned by day 60-90.
+- 30/60/90 reviews happened with two-way feedback.
+- On-call readiness was assessed separately before any on-call duty.
+- Onboarding documentation is measurably better than when the newcomer started (diff exists).
