@@ -47,7 +47,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**104 skill(s) across 19 domain(s).**
+**106 skill(s) across 19 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
@@ -59,7 +59,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 | Data Engineering (`data-engineering`) | 1 |
 | Databases (`databases`) | 8 |
 | Devops Sre (`devops-sre`) | 3 |
-| Distributed Systems (`distributed-systems`) | 12 |
+| Distributed Systems (`distributed-systems`) | 14 |
 | Engineering Foundations (`engineering-foundations`) | 10 |
 | Engineering Leadership (`engineering-leadership`) | 2 |
 | Engineering Research (`engineering-research`) | 1 |

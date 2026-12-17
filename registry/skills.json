@@ -2101,6 +2101,40 @@
       "last_reviewed": "2026-12-17"
     },
     {
+      "id": "multi-region-architecture",
+      "name": "multi-region-architecture",
+      "description": "Run across regions with explicit trade-offs - active-passive vs active-active, replication lag, conflict resolution, residency, and tested failover.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/multi-region-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "multi-region",
+        "replication",
+        "failover",
+        "data-residency",
+        "active-active",
+        "consistency"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+        "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html",
+        "https://www.allthingsdistributed.com/2022/07/patterns-for-building-multi-region-applications.html"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "mysql-operations",
       "name": "mysql-operations",
       "description": "Operate MySQL/InnoDB well - sql_mode, utf8mb4, index prefixes, gap locks, online DDL, replication, backups, and grants.",
@@ -2922,6 +2956,40 @@
         "https://owasp.org/www-community/attacks/Subdomain_takeover"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "service-discovery-and-load-balancing",
+      "name": "service-discovery-and-load-balancing",
+      "description": "Route traffic to healthy instances - DNS, registries, client/server-side balancing, health semantics, zone awareness, and mesh trade-offs.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/service-discovery-and-load-balancing",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "service-discovery",
+        "load-balancing",
+        "dns",
+        "kubernetes",
+        "service-mesh",
+        "health-checks"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://kubernetes.io/docs/concepts/services-networking/",
+        "https://grpc.io/blog/grpc-load-balancing/",
+        "https://sre.google/sre-book/load-balancing-frontend/"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "service-launch",
