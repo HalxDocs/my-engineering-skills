@@ -415,9 +415,11 @@ def check_links(skills: list[Skill], reporter: Reporter, external: bool = False,
                 if not resolved.exists():
                     reporter.error(section, f"{rel_posix(md_file)}: broken link '{target}'")
 
-    if external:
-        for url in sorted(external_targets):
-            status, note = _check_url(url)
+    if external and external_targets:
+        urls = sorted(external_targets)
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            outcomes = list(pool.map(lambda url: (url, _check_url(url)), urls))
+        for url, (status, note) in outcomes:
             where = external_targets[url]
             if status is None or status >= 500 or status in {401, 403, 405, 429}:
                 reporter.warn(section, f"{where}: {url} -> {note} (not treated as a hard failure)")
