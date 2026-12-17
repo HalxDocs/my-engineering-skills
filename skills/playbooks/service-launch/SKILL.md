@@ -201,3 +201,12 @@ Escalate to the launch owner for stage decisions, to the IC for incidents, to th
 - Close hypercare issues or transfer them to the backlog with owners.
 - Update the production-readiness checklist with lessons learned.
 - Schedule a 30-day reliability review.
+
+## Verification
+
+- Every readiness condition is closed or has a recorded risk acceptance.
+- The rollout log shows each stage with its metrics and the decision taken.
+- Abort criteria were written before the launch, not after a bad signal.
+- Kill switch and rollback were demonstrated, not assumed.
+- Hypercare exit criteria are met before the launch is declared complete.
+- The post-launch review is scheduled and the checklist updated.

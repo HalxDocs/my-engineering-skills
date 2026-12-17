@@ -50,7 +50,7 @@ When not to use:
 
 ```text
 - Sources: incident history, postmortem actions, review comments, on-call pain,
-  dependency advisories, coverage/flakiness data, architecture smells, TODO/FIXME,
+  dependency advisories, coverage/flakiness data, architecture smells, stale work markers,
   onboarding survey, support/ops tickets
 - Cost model: engineer-hours per change, incident impact, security exposure,
   hiring/onboarding drag, infra cost
@@ -188,3 +188,12 @@ Escalate to the engineering manager/product when capacity is the blocker, to the
 - Debt registers describe weaknesses - restrict access to the team, and never include credentials or exploit details in shared documents.
 - Accepted security risks need a named owner, compensating controls, and an expiry date.
 - Refactors can accidentally remove security checks - characterization tests must include security negative tests.
+
+## Verification
+
+- Every register item has a decision (pay/contain/accept), an owner, and a review date.
+- Each item scheduled for work has a measurable "done" definition.
+- Executed items show before/after evidence for their measure.
+- Accepted risks have a named owner, compensating controls, and an expiry.
+- The roadmap and capacity allocation reflect the agreed items.
+- The quarterly review is recorded and the register pruned.
