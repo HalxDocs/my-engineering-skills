@@ -39,6 +39,18 @@ This roadmap is organised by dependency and quality gates, not by file count. A 
 - Claiming certifications, benchmarks, or adoption that were not independently verified.
 - Agent lock-in: skills remain portable even when integration guides target specific agents.
 
+## Long-Term Ambition: 1,000+ Meaningful Improvements
+
+The project targets a long engineering history of 1,000+ **meaningful** commits. This is an
+outcome of sustained work, not a metric to game:
+
+- Every commit must be an independently useful change: a skill, a verified example, a test,
+  a documented fix, a playbook, a template, or tooling.
+- Empty commits, whitespace churn, artificially split changes, rewritten dates, or automated
+  noise are prohibited.
+- Progress is judged by the quality gates (validator, tests, link check, review), not by the
+  commit count. A thousand commits of low quality would be a failure, not an achievement.
+
 ## How Items Are Added
 
 Open an issue with the engineering problem, the intended audience (agent, engineer, team), and evidence for why the skill is needed.
