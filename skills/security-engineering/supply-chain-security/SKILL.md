@@ -123,8 +123,8 @@ Renovate/Dependabot with: grouped minor updates, tests required, lockfile commit
 - Consumers can verify: document how.
 
 ```bash
-cosign sign --yes ghcr.io/org/app@sha256:<digest>
-cosign verify ghcr.io/org/app@sha256:<digest> \
+cosign sign --yes ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST
+cosign verify ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST \
   --certificate-identity-regexp 'https://github.com/org/repo/.github/workflows/release.yml@refs/tags/v' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```

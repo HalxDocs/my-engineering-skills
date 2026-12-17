@@ -51,7 +51,7 @@ When not to use:
 
 ```dockerfile
 # syntax=docker/dockerfile:1
-FROM golang:1.26-alpine@sha256:<digest> AS build
+FROM golang:1.26-alpine@sha256:REPLACE_WITH_DIGEST AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN --mount=type=cache,target=/go/pkg/mod go mod download
@@ -59,7 +59,7 @@ COPY . .
 RUN --mount=type=cache,target=/go/pkg/mod \
     CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/app ./cmd/app
 
-FROM gcr.io/distroless/static-debian12:nonroot@sha256:<digest>
+FROM gcr.io/distroless/static-debian12:nonroot@sha256:REPLACE_WITH_DIGEST
 COPY --from=build /out/app /app
 USER nonroot:nonroot
 EXPOSE 8080
@@ -95,7 +95,7 @@ docker run --rm \
   --security-opt no-new-privileges \
   --pids-limit 256 --memory 512m --cpus 1 \
   --network app-net \
-  ghcr.io/org/app@sha256:<digest>
+  ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST
 ```
 
 Never: `--privileged`, mounting `/var/run/docker.sock`, `--pid=host`, `--network=host` for workloads that do not need it.
@@ -138,11 +138,11 @@ Also: NetworkPolicy default-deny, no service account tokens unless needed (`auto
 ### 4. Scan and manage lifecycle
 
 ```bash
-trivy image --severity HIGH,CRITICAL ghcr.io/org/app@sha256:<digest>
-grype ghcr.io/org/app@sha256:<digest>
-syft ghcr.io/org/app@sha256:<digest> -o cyclonedx-json > sbom.json
-cosign sign --yes ghcr.io/org/app@sha256:<digest>
-cosign verify ghcr.io/org/app@sha256:<digest> --certificate-identity-regexp ... --certificate-oidc-issuer ...
+trivy image --severity HIGH,CRITICAL ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST
+grype ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST
+syft ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST -o cyclonedx-json > sbom.json
+cosign sign --yes ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST
+cosign verify ghcr.io/org/app@sha256:REPLACE_WITH_DIGEST --certificate-identity-regexp ... --certificate-oidc-issuer ...
 ```
 
 - Policy: block critical CVEs with a fix available; time-bound exceptions with owners.
