@@ -1792,8 +1792,8 @@
       "last_reviewed": "2026-12-16"
     },
     {
-      "id": "redis",
-      "name": "redis",
+      "id": "redis-operations",
+      "name": "redis-operations",
       "description": "Operate Redis correctly - data structures, TTLs, eviction, persistence, replication, cluster, locks with fencing, and memory limits.",
       "category": "databases",
       "subcategory": "redis",

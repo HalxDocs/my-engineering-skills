@@ -1,5 +1,5 @@
 ---
-name: redis
+name: redis-operations
 description: Operate Redis correctly - data structures, TTLs, eviction, persistence, replication, cluster, locks with fencing, and memory limits.
 license: MIT
 metadata:

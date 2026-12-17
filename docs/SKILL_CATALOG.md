@@ -69,7 +69,7 @@ Filter by domain below, or use the machine-readable registry in `registry/skills
 | --- | --- | --- | --- | --- |
 | [indexing-and-query-optimization](../skills/databases/indexing-and-query-optimization/SKILL.md) | Make slow SQL fast with evidence - read EXPLAIN plans, design indexes, rewrite queries, and verify without guessing. | - | reviewed | `skills/databases/indexing-and-query-optimization` |
 | [postgresql-core](../skills/databases/postgresql/postgresql-core/SKILL.md) | Operate PostgreSQL well - schema types, constraints, indexes, vacuum, connections, locks, backups, roles, and monitoring. | - | reviewed | `skills/databases/postgresql/postgresql-core` |
-| [redis](../skills/databases/redis/redis-operations/SKILL.md) | Operate Redis correctly - data structures, TTLs, eviction, persistence, replication, cluster, locks with fencing, and memory limits. | - | reviewed | `skills/databases/redis/redis-operations` |
+| [redis-operations](../skills/databases/redis/redis-operations/SKILL.md) | Operate Redis correctly - data structures, TTLs, eviction, persistence, replication, cluster, locks with fencing, and memory limits. | - | reviewed | `skills/databases/redis/redis-operations` |
 | [transactions-and-isolation](../skills/databases/transactions-and-isolation/SKILL.md) | Reason about ACID and isolation - MVCC snapshots, anomaly tables, locking, deadlocks, serialization retries, and optimistic concurrency. | - | reviewed | `skills/databases/transactions-and-isolation` |
 
 ## Devops Sre
