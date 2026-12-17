@@ -40,6 +40,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "clocks-and-ordering",
+      "name": "clocks-and-ordering",
+      "description": "Handle time correctly - wall vs monotonic clocks, skew, causality, Lamport/vector/HLC clocks, and timestamp pitfalls.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/clocks-and-ordering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "clocks",
+        "ordering",
+        "causality",
+        "lamport",
+        "vector-clock",
+        "hlc",
+        "time"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martin.kleppmann.com/2018/01/23/clock-confusion.html",
+        "https://cse.buffalo.edu/~demirbas/publications/hlc.pdf",
+        "https://cloud.google.com/spanner/docs/true-time-external-consistency"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "code-review",
       "name": "code-review",
       "description": "Review a change for correctness, security, operability, tests, and maintainability - with actionable, prioritized comments.",
@@ -332,6 +367,40 @@
       "references": [
         "https://google.github.io/eng-practices/",
         "https://www.atlassian.com/incident-management"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "event-driven-architecture",
+      "name": "event-driven-architecture",
+      "description": "Design events as contracts - notification vs state transfer vs event sourcing, CQRS projections, schemas, replay, and deletion.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/event-driven-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "event-driven",
+        "event-sourcing",
+        "cqrs",
+        "domain-events",
+        "schema-evolution",
+        "projections"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martinfowler.com/articles/201701-event-driven.html",
+        "https://microservices.io/patterns/data/event-sourcing.html",
+        "https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-the-difference/"
       ],
       "last_reviewed": "2026-12-16"
     },
