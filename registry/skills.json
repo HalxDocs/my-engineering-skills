@@ -861,6 +861,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "dynamodb",
+      "name": "dynamodb",
+      "description": "Design DynamoDB around access patterns - partition/sort keys, GSIs, capacity modes, conditional writes, streams, TTL, and cost.",
+      "category": "databases",
+      "subcategory": "dynamodb",
+      "path": "skills/databases/dynamodb/dynamodb",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "dynamodb",
+        "aws",
+        "nosql",
+        "key-value",
+        "single-table-design",
+        "capacity",
+        "gsi",
+        "streams"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/",
+        "https://aws.amazon.com/blogs/compute/choosing-the-right-dynamodb-partition-key/",
+        "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-general-nosql-design.html"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "engineering-onboarding",
       "name": "engineering-onboarding",
       "description": "Ramp a new engineer in weeks - verified environment setup, shipped first change, 30/60/90 milestones, buddy system, and feedback loops.",
@@ -1647,6 +1682,75 @@
         "https://kafka.apache.org/documentation/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "mongodb",
+      "name": "mongodb",
+      "description": "Use MongoDB deliberately - document modelling for access patterns, compound indexes, aggregation, transactions, replica sets, sharding, and RBAC.",
+      "category": "databases",
+      "subcategory": "mongodb",
+      "path": "skills/databases/mongodb/mongodb",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "mongodb",
+        "document-database",
+        "nosql",
+        "indexes",
+        "aggregation",
+        "sharding",
+        "replica-set",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.mongodb.com/docs/manual/",
+        "https://www.mongodb.com/docs/manual/data-modeling/",
+        "https://www.mongodb.com/docs/manual/core/data-model-design/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
+      "id": "mysql",
+      "name": "mysql",
+      "description": "Operate MySQL/InnoDB well - sql_mode, utf8mb4, index prefixes, gap locks, online DDL, replication, backups, and grants.",
+      "category": "databases",
+      "subcategory": "mysql",
+      "path": "skills/databases/mysql/mysql-operations",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "mysql",
+        "innodb",
+        "database",
+        "replication",
+        "backups",
+        "indexes",
+        "ddl",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://dev.mysql.com/doc/refman/8.4/en/",
+        "https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "observability-and-telemetry",
@@ -2502,6 +2606,40 @@
         "https://modern-sql.com/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "sqlite",
+      "name": "sqlite",
+      "description": "Use SQLite correctly - WAL mode, busy timeouts, single-writer discipline, STRICT tables, pragmas, backups, and migrations.",
+      "category": "databases",
+      "subcategory": "sqlite",
+      "path": "skills/databases/sqlite/sqlite",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "sqlite",
+        "embedded-database",
+        "wal",
+        "mobile",
+        "cli",
+        "testing",
+        "migrations"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.sqlite.org/whentouse.html",
+        "https://www.sqlite.org/pragma.html",
+        "https://www.sqlite.org/lang_transaction.html"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "supply-chain-security",
