@@ -47,13 +47,13 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**48 skill(s) across 10 domain(s).**
+**50 skill(s) across 10 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
 | Api Engineering (`api-engineering`) | 1 |
 | Backend Engineering (`backend-engineering`) | 5 |
-| Cloud Infrastructure (`cloud-infrastructure`) | 1 |
+| Cloud Infrastructure (`cloud-infrastructure`) | 3 |
 | Databases (`databases`) | 3 |
 | Devops Sre (`devops-sre`) | 2 |
 | Distributed Systems (`distributed-systems`) | 10 |

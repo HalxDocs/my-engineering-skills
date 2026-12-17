@@ -581,6 +581,43 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "gitops-and-cicd",
+      "name": "gitops-and-cicd",
+      "description": "Deliver software safely - CI stages, immutable artifacts, GitOps with Argo CD/Flux, environment promotion, and rollback.",
+      "category": "cloud-infrastructure",
+      "subcategory": null,
+      "path": "skills/cloud-infrastructure/gitops-and-cicd",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "devops",
+        "gitops",
+        "ci-cd",
+        "argocd",
+        "flux",
+        "deployment",
+        "rollback",
+        "dora",
+        "policy-as-code"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://argo-cd.readthedocs.io/",
+        "https://fluxcd.io/flux/",
+        "https://dora.dev/",
+        "https://slsa.dev/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "go-cli",
       "name": "go-cli",
       "description": "Build Go command-line tools that compose - exit codes, streams, config precedence, signals, testable run(), and safe defaults.",
@@ -1023,6 +1060,42 @@
         "https://www.postgresql.org/docs/current/using-explain.html",
         "https://use-the-index-luke.com/",
         "https://www.postgresql.org/docs/current/pgstatstatements.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "kubernetes-production",
+      "name": "kubernetes-production",
+      "description": "Run workloads reliably on Kubernetes - probes, resources, autoscaling, PDBs, rollout, networking, RBAC, and triage.",
+      "category": "cloud-infrastructure",
+      "subcategory": null,
+      "path": "skills/cloud-infrastructure/kubernetes-production",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "kubernetes",
+        "production",
+        "deployments",
+        "probes",
+        "autoscaling",
+        "pdb",
+        "rbac",
+        "network-policy",
+        "operations"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://kubernetes.io/docs/concepts/",
+        "https://kubernetes.io/docs/tasks/run-application/configure-pdb/",
+        "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
       ],
       "last_reviewed": "2026-12-16"
     },
