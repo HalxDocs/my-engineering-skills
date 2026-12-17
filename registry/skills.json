@@ -1473,6 +1473,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "javascript-engineering",
+      "name": "javascript-engineering",
+      "description": "Write modern JavaScript correctly - ESM, async and the event loop, equality and coercion traps, errors, immutability, and security.",
+      "category": "programming-languages",
+      "subcategory": "javascript",
+      "path": "skills/programming-languages/javascript/javascript-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "javascript",
+      "tags": [
+        "javascript",
+        "node",
+        "esm",
+        "async",
+        "promises",
+        "event-loop",
+        "closures",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+        "https://nodejs.org/docs/latest/api/",
+        "https://github.com/goldbergyoni/nodebestpractices"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "kubernetes-production",
       "name": "kubernetes-production",
       "description": "Run workloads reliably on Kubernetes - probes, resources, autoscaling, PDBs, rollout, networking, RBAC, and triage.",
@@ -1645,6 +1680,41 @@
         "https://opentelemetry.io/docs/",
         "https://sre.google/sre-book/monitoring-distributed-systems/",
         "https://www.brendangregg.com/usemethod.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "offline-first-mobile",
+      "name": "offline-first-mobile",
+      "description": "Design mobile apps that work offline - local source of truth, sync protocol, conflict resolution, idempotent mutations, and honest UX states.",
+      "category": "mobile-engineering",
+      "subcategory": null,
+      "path": "skills/mobile-engineering/offline-first-mobile",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "mobile",
+        "offline-first",
+        "sync",
+        "sqlite",
+        "conflict-resolution",
+        "crdt",
+        "flutter",
+        "react-native"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://offlinefirst.org/",
+        "https://www.sqlite.org/whentouse.html",
+        "https://developer.android.com/topic/architecture/data-layer/offline-first"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -1950,6 +2020,41 @@
         "https://packaging.python.org/en/latest/",
         "https://docs.astral.sh/ruff/",
         "https://mypy.readthedocs.io/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "rag-and-vector-search",
+      "name": "rag-and-vector-search",
+      "description": "Build retrieval-augmented generation that is grounded and authorized - chunking, embeddings, hybrid search, reranking, citations, and evals.",
+      "category": "ai-ml-engineering",
+      "subcategory": null,
+      "path": "skills/ai-ml-engineering/rag-and-vector-search",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "rag",
+        "embeddings",
+        "vector-database",
+        "retrieval",
+        "hybrid-search",
+        "reranking",
+        "evals"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+        "https://github.com/pgvector/pgvector",
+        "https://arxiv.org/abs/2312.10997"
       ],
       "last_reviewed": "2026-12-16"
     },

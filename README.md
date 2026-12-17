@@ -47,12 +47,12 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**83 skill(s) across 18 domain(s).**
+**86 skill(s) across 19 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
 | Agent Engineering (`agent-engineering`) | 2 |
-| Ai Ml Engineering (`ai-ml-engineering`) | 1 |
+| Ai Ml Engineering (`ai-ml-engineering`) | 2 |
 | Api Engineering (`api-engineering`) | 2 |
 | Backend Engineering (`backend-engineering`) | 5 |
 | Cloud Infrastructure (`cloud-infrastructure`) | 3 |
@@ -64,9 +64,10 @@ The installer never overwrites existing skills unless `--force` is given, record
 | Engineering Leadership (`engineering-leadership`) | 1 |
 | Engineering Research (`engineering-research`) | 1 |
 | Frontend Engineering (`frontend-engineering`) | 1 |
+| Mobile Engineering (`mobile-engineering`) | 1 |
 | Observability (`observability`) | 1 |
 | Playbooks (`playbooks`) | 20 |
-| Programming Languages (`programming-languages`) | 14 |
+| Programming Languages (`programming-languages`) | 15 |
 | Security Engineering (`security-engineering`) | 4 |
 | Technical Writing (`technical-writing`) | 1 |
 
