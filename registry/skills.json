@@ -285,6 +285,44 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "aws-architecture",
+      "name": "aws-architecture",
+      "description": "Design on AWS - account structure, IAM, VPC, compute choices, S3/RDS/messaging, multi-AZ, observability, cost, and Well-Architected pillars.",
+      "category": "cloud-infrastructure",
+      "subcategory": "aws",
+      "path": "skills/cloud-infrastructure/aws/aws-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "aws",
+        "cloud",
+        "architecture",
+        "well-architected",
+        "iam",
+        "vpc",
+        "s3",
+        "rds",
+        "lambda",
+        "eks",
+        "cost"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+        "https://docs.aws.amazon.com/vpc/latest/userguide/",
+        "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "caching-strategies",
       "name": "caching-strategies",
       "description": "Cache with a correctness story - layers, patterns, invalidation, stampedes, hot keys, tenant isolation, and metrics.",
@@ -865,6 +903,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "deployment-strategies",
+      "name": "deployment-strategies",
+      "description": "Choose how new versions get traffic - rolling, blue-green, canary, shadow, rings, flags - with compatibility, abort criteria, and rollback.",
+      "category": "devops-sre",
+      "subcategory": null,
+      "path": "skills/devops-sre/deployment-strategies",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "devops",
+        "deployment",
+        "canary",
+        "blue-green",
+        "rolling",
+        "feature-flags",
+        "progressive-delivery",
+        "rollback"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/workbook/canarying-releases/",
+        "https://martinfowler.com/bliki/BlueGreenDeployment.html",
+        "https://martinfowler.com/articles/feature-toggles.html"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "design-systems",
       "name": "design-systems",
       "description": "Build a shared UI system - semantic tokens, component APIs, docs, accessibility, versioning, adoption, and governance.",
@@ -895,6 +968,40 @@
         "https://www.designsystemscollective.com/",
         "https://atomicdesign.bradfrost.com/",
         "https://www.w3.org/WAI/ARIA/apg/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
+      "id": "dimensional-modelling",
+      "name": "dimensional-modelling",
+      "description": "Model analytical data for clarity and speed - grain, facts and dimensions, star schemas, SCDs, conformed dimensions, and data contracts.",
+      "category": "data-engineering",
+      "subcategory": null,
+      "path": "skills/data-engineering/dimensional-modelling",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "data-engineering",
+        "dimensional-modelling",
+        "star-schema",
+        "kimball",
+        "scd",
+        "data-warehouse",
+        "analytics"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/",
+        "https://www.getdbt.com/analytics-engineering/",
+        "https://dataintensive.net/"
       ],
       "last_reviewed": "2026-12-17"
     },
@@ -1266,6 +1373,42 @@
         "https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-the-difference/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "flutter-dart-mobile",
+      "name": "flutter-dart-mobile",
+      "description": "Build Flutter apps with Dart 3 - feature-first architecture, state choices, validated models, accessibility, widget tests, and performance.",
+      "category": "mobile-engineering",
+      "subcategory": "flutter",
+      "path": "skills/mobile-engineering/flutter/flutter-dart-mobile",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "dart",
+      "tags": [
+        "flutter",
+        "dart",
+        "mobile",
+        "widgets",
+        "state-management",
+        "riverpod",
+        "bloc",
+        "testing",
+        "accessibility"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.flutter.dev/",
+        "https://dart.dev/language",
+        "https://docs.flutter.dev/testing"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "gitops-and-cicd",
