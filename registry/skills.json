@@ -167,6 +167,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "distributed-systems-fundamentals",
+      "name": "distributed-systems-fundamentals",
+      "description": "Reason about distributed systems - partial failure, timeouts, duplicates, clocks, consistency, and safety vs liveness.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/distributed-systems-fundamentals",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "partial-failure",
+        "consistency",
+        "cap",
+        "reliability",
+        "fundamentals"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
+        "https://jepsen.io/consistency",
+        "https://aws.amazon.com/builders-library/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "engineering-workflow",
       "name": "engineering-workflow",
       "description": "Run an engineering task end-to-end with evidence - clarify, investigate, plan, implement, verify, review, and report.",
@@ -576,6 +609,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "idempotency-and-exactly-once",
+      "name": "idempotency-and-exactly-once",
+      "description": "Make effects happen once despite retries - idempotency keys, dedupe stores, inbox/outbox, and crash-point reasoning.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/idempotency-and-exactly-once",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "idempotency",
+        "exactly-once",
+        "outbox",
+        "inbox",
+        "retries",
+        "deduplication"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://stripe.com/docs/api/idempotent_requests",
+        "https://microservices.io/patterns/data/transactional-outbox.html",
+        "https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "refactoring",
       "name": "refactoring",
       "description": "Change code structure safely - characterization tests, small steps, seams, strangler migration, and measured outcomes.",
@@ -604,6 +671,41 @@
         "https://refactoring.com/",
         "https://martinfowler.com/bliki/StranglerFigApplication.html",
         "https://understandlegacycode.com/blog/a-process-to-do-safe-changes-in-a-complex-codebase/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "retries-timeouts-circuit-breakers",
+      "name": "retries-timeouts-circuit-breakers",
+      "description": "Make remote calls resilient - deadline budgets, safe retries with jitter, circuit breakers, bulkheads, and load shedding.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/retries-timeouts-circuit-breakers",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "retries",
+        "timeouts",
+        "circuit-breaker",
+        "backoff",
+        "jitter",
+        "resilience",
+        "backpressure"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+        "https://grpc.io/docs/guides/retry/",
+        "https://sre.google/sre-book/handling-overload/"
       ],
       "last_reviewed": "2026-12-16"
     },

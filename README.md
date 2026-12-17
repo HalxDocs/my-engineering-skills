@@ -47,10 +47,11 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**21 skill(s) across 2 domain(s).**
+**24 skill(s) across 3 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
+| Distributed Systems (`distributed-systems`) | 3 |
 | Engineering Foundations (`engineering-foundations`) | 10 |
 | Programming Languages (`programming-languages`) | 11 |
 
