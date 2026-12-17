@@ -865,6 +865,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "design-systems",
+      "name": "design-systems",
+      "description": "Build a shared UI system - semantic tokens, component APIs, docs, accessibility, versioning, adoption, and governance.",
+      "category": "frontend-engineering",
+      "subcategory": null,
+      "path": "skills/frontend-engineering/design-systems",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "frontend",
+        "design-system",
+        "design-tokens",
+        "components",
+        "accessibility",
+        "versioning",
+        "governance"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.designsystemscollective.com/",
+        "https://atomicdesign.bradfrost.com/",
+        "https://www.w3.org/WAI/ARIA/apg/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "disaster-recovery",
       "name": "disaster-recovery",
       "description": "Recover from region, cluster, or data loss - declare, protect remaining data, choose failover or restore, verify integrity, and reconcile.",
@@ -3538,6 +3572,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "terraform-iac",
+      "name": "terraform-iac",
+      "description": "Manage infrastructure as code - module structure, remote locked state, reviewed plans, policy checks, drift detection, and safe applies.",
+      "category": "cloud-infrastructure",
+      "subcategory": null,
+      "path": "skills/cloud-infrastructure/terraform-iac",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "infrastructure-as-code",
+        "terraform",
+        "opentofu",
+        "state",
+        "modules",
+        "drift",
+        "policy-as-code",
+        "ci-cd"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://developer.hashicorp.com/terraform/docs",
+        "https://opentofu.org/docs/",
+        "https://www.terraform.io/docs/language/state/index.html"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "testing-strategy",
       "name": "testing-strategy",
       "description": "Choose and design the right tests for a change - risk-based levels, determinism, test data, and CI gates.",
@@ -3708,6 +3777,40 @@
         "https://typescript-eslint.io/rules/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "web-accessibility",
+      "name": "web-accessibility",
+      "description": "Build accessible web UIs - semantic HTML, keyboard and focus, forms and errors, contrast, ARIA discipline, and testing.",
+      "category": "frontend-engineering",
+      "subcategory": null,
+      "path": "skills/frontend-engineering/web-accessibility",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "frontend",
+        "accessibility",
+        "a11y",
+        "wcag",
+        "aria",
+        "keyboard",
+        "screen-reader"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.w3.org/WAI/WCAG22/quickref/",
+        "https://www.w3.org/WAI/ARIA/apg/",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "web-application-security",
