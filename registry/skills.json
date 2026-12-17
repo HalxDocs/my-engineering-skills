@@ -924,6 +924,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "indexing-and-query-optimization",
+      "name": "indexing-and-query-optimization",
+      "description": "Make slow SQL fast with evidence - read EXPLAIN plans, design indexes, rewrite queries, and verify without guessing.",
+      "category": "databases",
+      "subcategory": null,
+      "path": "skills/databases/indexing-and-query-optimization",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "database",
+        "indexing",
+        "query-optimization",
+        "explain",
+        "postgresql",
+        "performance",
+        "n-plus-one"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/using-explain.html",
+        "https://use-the-index-luke.com/",
+        "https://www.postgresql.org/docs/current/pgstatstatements.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "messaging-patterns",
       "name": "messaging-patterns",
       "description": "Pick and implement messaging patterns - queues, pub/sub, logs, outbox, inbox, sagas, DLQ - with explicit semantics.",
@@ -991,6 +1025,41 @@
         "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
         "https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/",
         "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "postgresql-core",
+      "name": "postgresql-core",
+      "description": "Operate PostgreSQL well - schema types, constraints, indexes, vacuum, connections, locks, backups, roles, and monitoring.",
+      "category": "databases",
+      "subcategory": "postgresql",
+      "path": "skills/databases/postgresql/postgresql-core",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "postgresql",
+        "database",
+        "mvcc",
+        "vacuum",
+        "indexes",
+        "connection-pooling",
+        "backup",
+        "rls"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/",
+        "https://wiki.postgresql.org/wiki/Don%27t_Do_This",
+        "https://www.postgresql.org/docs/current/runtime-config-resource.html"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -1262,6 +1331,41 @@
         "https://martinfowler.com/articles/practical-test-pyramid.html",
         "https://kentcdodds.com/blog/write-tests",
         "https://go.dev/doc/fuzz/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "transactions-and-isolation",
+      "name": "transactions-and-isolation",
+      "description": "Reason about ACID and isolation - MVCC snapshots, anomaly tables, locking, deadlocks, serialization retries, and optimistic concurrency.",
+      "category": "databases",
+      "subcategory": null,
+      "path": "skills/databases/transactions-and-isolation",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "database",
+        "transactions",
+        "isolation-levels",
+        "mvcc",
+        "locking",
+        "deadlocks",
+        "serializable",
+        "concurrency"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.postgresql.org/docs/current/transaction-iso.html",
+        "https://www.postgresql.org/docs/current/explicit-locking.html",
+        "https://jepsen.io/consistency"
       ],
       "last_reviewed": "2026-12-16"
     }
