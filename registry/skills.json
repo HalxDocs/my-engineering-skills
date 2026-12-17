@@ -621,6 +621,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "deployment-and-rollback",
+      "name": "deployment-and-rollback",
+      "description": "Ship changes safely - pre-deploy checks, canary watch, written abort criteria, rollback vs fix-forward, and post-deploy verification.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/deployment-and-rollback",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "deployment",
+        "rollback",
+        "canary",
+        "blue-green",
+        "feature-flags",
+        "change-management"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/workbook/canarying-releases/",
+        "https://martinfowler.com/bliki/BlueGreenDeployment.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "disaster-recovery",
       "name": "disaster-recovery",
       "description": "Recover from region, cluster, or data loss - declare, protect remaining data, choose failover or restore, verify integrity, and reconcile.",
@@ -1859,6 +1892,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "service-launch",
+      "name": "service-launch",
+      "description": "Take a service from ready to live - go/no-go, staged rollout, canary criteria, hypercare, abort conditions, and post-launch review.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/service-launch",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "launch",
+        "rollout",
+        "canary",
+        "hypercare",
+        "rollout-plan",
+        "go-live"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/sre-book/reliable-product-launches/",
+        "https://launchdarkly.com/blog/what-is-a-canary-release/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "slo-and-error-budgets",
       "name": "slo-and-error-budgets",
       "description": "Define and use SLIs, SLOs, SLAs, and error budgets - user-centric targets, windows, burn rates, and release policy.",
@@ -1957,6 +2023,38 @@
         "https://aws.amazon.com/architecture/well-architected/",
         "https://c4model.com/",
         "https://www.cs.cornell.edu/courses/cs641/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "technical-debt-review",
+      "name": "technical-debt-review",
+      "description": "Make technical debt visible and decide deliberately - inventory, impact scoring, pay/contain/accept, roadmap integration, and outcome tracking.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/technical-debt-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "technical-debt",
+        "refactoring",
+        "prioritization",
+        "engineering-management",
+        "roadmap"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martinfowler.com/bliki/TechnicalDebtQuadrant.html",
+        "https://sre.google/sre-book/postmortem-culture/"
       ],
       "last_reviewed": "2026-12-16"
     },
