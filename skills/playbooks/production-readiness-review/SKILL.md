@@ -181,3 +181,29 @@ Escalate to the engineering director when owner and reviewers disagree on blocki
 - Re-run the review after the first month of production (what did we miss?).
 - Feed lessons into the checklist.
 - Schedule the next review for major changes, not only launches.
+
+## Verification
+
+- Every checklist item has an evidence link or a recorded failure with an accepted risk.
+- Claimed demos were executed live (rollback in staging, backup restore), not just described.
+- Conditions have an owner and a date and are tracked in the issue tracker.
+- The decision record is committed with attendees and dissent.
+- A first-month post-launch review is scheduled.
+
+## Failure Modes and Anti-Patterns
+
+- **Rubber stamp under launch pressure** - the most common failure.
+- **Slide-driven review** with no evidence or demos.
+- **Conditions forgotten** after launch.
+- **Reviewers with a conflict of interest** deciding alone.
+- **Reviewing code but not operations** (who pages? can they roll back?).
+- **Blocking on polish while missing a data-loss risk** (or the reverse).
+- **No decision recorded** - "we discussed it" is not a gate.
+- **Checklist copied and not adapted** to the service's actual risk.
+
+## Security Considerations
+
+- The evidence pack describes architecture and weaknesses: store it with restricted access, and never include real credentials or production data.
+- Security findings must be tracked to closure; accepted risks need a named owner and an expiry date.
+- Reviewers should verify authz tests and secret handling themselves, not trust a claim.
+- Public launch communications should not reveal unpatched weaknesses.

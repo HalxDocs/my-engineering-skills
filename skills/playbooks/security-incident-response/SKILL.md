@@ -195,3 +195,35 @@ Escalate to legal and executive immediately for suspected customer/regulated dat
 - Update threat model, secret scanning, dependency policy, and training.
 - Review insurance and contract implications.
 - Retain the report per legal-hold policy.
+
+## Verification
+
+- Evidence was preserved with hashes and chain of custody before remediation.
+- Persistence mechanisms were enumerated and removed; a second pass found nothing new.
+- Every credential and session in the affected scope was rotated and the old ones confirmed invalid.
+- The rebuilt/restored environment passed integrity checks.
+- Scope and data impact are documented with evidence, not estimates alone.
+- Counsel recorded the notification decision.
+- Recurrence monitoring is in place.
+
+## Failure Modes and Anti-Patterns
+
+- **Wiping or rebooting** before snapshotting - evidence gone.
+- **Tipping off the attacker** by locking accounts noisily before you can contain.
+- **Rotating only the one known key** while others remain valid.
+- **Treating it as a normal outage** and just restoring service.
+- **Forgetting OAuth grants, refresh tokens, CI tokens, and signing keys**.
+- **Public speculation** before scope is known.
+- **No chain of custody** for evidence.
+- **Assuming the first alert is the full scope.**
+- **Not involving counsel early** on a possible data breach.
+- **Doing forensic analysis on the live host** with attacker tools present.
+
+## Security Considerations
+
+- Communicate out of band (assume corporate channels may be monitored).
+- Use a private channel and a need-to-know circle; do not paste attacker payloads into public tools.
+- Preserve legal hold; do not delete logs even when they are noisy.
+- Analyze copies of binaries, never execute attacker-supplied code.
+- Notification is counsel-led; engineering provides facts and timestamps.
+- Rotate credentials from a clean machine.

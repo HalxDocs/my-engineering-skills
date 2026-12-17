@@ -183,3 +183,34 @@ Escalation path: on-call -> secondary -> service owner -> engineering manager ->
 - Complete postmortem action items; review them at the next reliability review.
 - Update runbooks, alerts, dashboards, and capacity plans.
 - If the same class of incident recurs, escalate to a design problem, not another patch.
+
+## Verification
+
+The response is verified when:
+
+- SLIs (error rate, latency, saturation) confirm the user impact ended - not "it seems fine".
+- A before/after metric snapshot is attached to the incident record.
+- Data integrity was checked explicitly (counts reconciled, no partial writes, no duplicates).
+- The timeline is complete: detection, declaration, each change, mitigation, resolution.
+- Temporary mitigations are removed or ticketed.
+- The postmortem is scheduled and action items have owners and dates.
+
+## Failure Modes and Anti-Patterns
+
+- **No named IC**: everyone debugs, nobody decides.
+- **Multiple simultaneous changes**: no one can tell what worked.
+- **Declaring late** because it "might not be an incident".
+- **Chasing root cause while users are down** instead of mitigating.
+- **No communication**: stakeholders escalate through other channels and add noise.
+- **Running commands from memory** against production.
+- **Ignoring data integrity** after the errors stop.
+- **Skipping the postmortem** or leaving action items unowned.
+- **Blame** driving people to hide facts.
+- **The same IC for hours** without relief.
+
+## Security Considerations
+
+- Incident channels, logs, and dumps may contain secrets or customer data: restrict access and redact before sharing broadly.
+- Never disable authentication, authorization, or network controls as a "quick fix" without IC approval, a time limit, and a rollback.
+- If compromise is suspected, preserve evidence, keep details in a private channel, and switch to `security-incident-response`.
+- Status-page text is public: state impact facts, never speculation about cause or blame.
