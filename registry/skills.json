@@ -1508,6 +1508,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "java-engineering",
+      "name": "java-engineering",
+      "description": "Write modern Java - records, sealed types, pattern matching, exception discipline, virtual threads, JVM tuning basics, and dependency security.",
+      "category": "programming-languages",
+      "subcategory": "java",
+      "path": "skills/programming-languages/java/java-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "java",
+      "tags": [
+        "java",
+        "jvm",
+        "records",
+        "sealed-interfaces",
+        "virtual-threads",
+        "concurrency",
+        "spring",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://dev.java/",
+        "https://openjdk.org/jeps/444",
+        "https://docs.oracle.com/en/java/javase/21/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "javascript-engineering",
       "name": "javascript-engineering",
       "description": "Write modern JavaScript correctly - ESM, async and the event loop, equality and coercion traps, errors, immutability, and security.",
@@ -2368,6 +2403,42 @@
         "https://sre.google/sre-book/handling-overload/"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "rust-engineering",
+      "name": "rust-engineering",
+      "description": "Write idiomatic Rust - ownership and borrowing, enums for state, typed errors, async without blocking, unsafe policy, clippy, and auditing.",
+      "category": "programming-languages",
+      "subcategory": "rust",
+      "path": "skills/programming-languages/rust/rust-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "rust",
+      "tags": [
+        "rust",
+        "ownership",
+        "lifetimes",
+        "error-handling",
+        "async",
+        "tokio",
+        "traits",
+        "unsafe",
+        "cargo"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://doc.rust-lang.org/book/",
+        "https://doc.rust-lang.org/nomicon/",
+        "https://rust-lang.github.io/api-guidelines/"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "secrets-management",
