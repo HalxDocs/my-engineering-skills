@@ -1,0 +1,501 @@
+{
+  "schema_version": "1",
+  "library": {
+    "name": "halx-engineering-skills",
+    "version": "0.1.0",
+    "license": "MIT"
+  },
+  "skills": [
+    {
+      "id": "clean-architecture",
+      "name": "clean-architecture",
+      "description": "Structure code around boundaries and dependencies that stay testable and cheap to change - without ceremonial layers.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/clean-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "architecture",
+        "boundaries",
+        "dependency-rule",
+        "hexagonal",
+        "modular-monolith",
+        "refactoring"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html",
+        "https://alistair.cockburn.us/hexagonal-architecture/",
+        "https://martinfowler.com/bliki/StranglerFigApplication.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "code-review",
+      "name": "code-review",
+      "description": "Review a change for correctness, security, operability, tests, and maintainability - with actionable, prioritized comments.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/code-review",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "code-review",
+        "pull-requests",
+        "correctness",
+        "security",
+        "review-culture"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://google.github.io/eng-practices/review/",
+        "https://conventionalcomments.org/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "codebase-investigation",
+      "name": "codebase-investigation",
+      "description": "Map an unfamiliar codebase quickly and defensibly - entry points, data flow, conventions, tests - before changing it.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/codebase-investigation",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "investigation",
+        "onboarding",
+        "code-reading",
+        "architecture-discovery",
+        "due-diligence"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://git-scm.com/docs",
+        "https://github.com/BurntSushi/ripgrep"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "context-engineering",
+      "name": "context-engineering",
+      "description": "Curate the context an AI agent needs - task briefs, repo maps, constraints, examples, and handoffs - within a budget.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/context-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "context-engineering",
+        "agents",
+        "prompt-engineering",
+        "retrieval",
+        "handoff",
+        "ai-assisted-development"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "https://agentskills.io/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "debugging-mastery",
+      "name": "debugging-mastery",
+      "description": "Find root causes with evidence - reproduce, minimize, instrument, bisect, hypothesize, fix, and prove the fix.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/debugging-mastery",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "debugging",
+        "root-cause",
+        "reproduction",
+        "bisect",
+        "profiling",
+        "incident"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://git-scm.com/docs/git-bisect",
+        "https://go.dev/blog/pprof",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Debugging"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "engineering-workflow",
+      "name": "engineering-workflow",
+      "description": "Run an engineering task end-to-end with evidence - clarify, investigate, plan, implement, verify, review, and report.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/engineering-workflow",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "workflow",
+        "planning",
+        "delivery",
+        "verification",
+        "engineering-discipline"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://google.github.io/eng-practices/",
+        "https://www.atlassian.com/incident-management"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-concurrency",
+      "name": "go-concurrency",
+      "description": "Design, review, and debug concurrent Go - goroutine lifetimes, channels, context, locks, backpressure, and shutdown.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-concurrency",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "concurrency",
+        "goroutines",
+        "channels",
+        "context",
+        "race-detector",
+        "worker-pool"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/doc/effective_go#concurrency",
+        "https://go.dev/blog/pipelines",
+        "https://pkg.go.dev/golang.org/x/sync/errgroup",
+        "https://go.dev/ref/mem"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-errors",
+      "name": "go-errors",
+      "description": "Design, wrap, classify, and test Go errors - sentinel vs typed errors, boundaries, retries, and HTTP mapping.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-errors",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "errors",
+        "error-handling",
+        "observability",
+        "retries"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/blog/error-handling-and-go",
+        "https://go.dev/ref/spec#Errors",
+        "https://pkg.go.dev/errors"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-fundamentals",
+      "name": "go-fundamentals",
+      "description": "Write and review idiomatic, production-grade Go - modules, types, interfaces, slices, generics, and tooling.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-fundamentals",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "fundamentals",
+        "idioms",
+        "modules",
+        "interfaces",
+        "generics"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/doc/effective_go",
+        "https://go.dev/blog/",
+        "https://github.com/uber-go/guide"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-http-services",
+      "name": "go-http-services",
+      "description": "Build production Go HTTP services - routing, middleware, timeouts, graceful shutdown, security, and tests.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-http-services",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "http",
+        "net-http",
+        "middleware",
+        "graceful-shutdown",
+        "security-headers",
+        "rest"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://pkg.go.dev/net/http",
+        "https://go.dev/blog/routing-enhancements",
+        "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "go-testing",
+      "name": "go-testing",
+      "description": "Test Go properly - table tests, fakes, integration, fuzzing, benchmarks, race detection, and CI gates.",
+      "category": "programming-languages",
+      "subcategory": "go",
+      "path": "skills/programming-languages/go/go-testing",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "go",
+      "tags": [
+        "go",
+        "testing",
+        "table-driven",
+        "fuzzing",
+        "benchmarks",
+        "race-detector",
+        "integration-tests"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://go.dev/doc/testing",
+        "https://go.dev/doc/fuzz/",
+        "https://go.dev/blog/subtests",
+        "https://pkg.go.dev/testing"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "refactoring",
+      "name": "refactoring",
+      "description": "Change code structure safely - characterization tests, small steps, seams, strangler migration, and measured outcomes.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/refactoring",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "refactoring",
+        "legacy-code",
+        "technical-debt",
+        "strangler-fig",
+        "testing"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://refactoring.com/",
+        "https://martinfowler.com/bliki/StranglerFigApplication.html",
+        "https://understandlegacycode.com/blog/a-process-to-do-safe-changes-in-a-complex-codebase/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "system-design",
+      "name": "system-design",
+      "description": "Design a system from requirements and constraints - capacity, interfaces, data, failure modes, trade-offs, and rollout.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/system-design",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "system-design",
+        "architecture",
+        "capacity-planning",
+        "trade-offs",
+        "design-review"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://aws.amazon.com/architecture/well-architected/",
+        "https://c4model.com/",
+        "https://www.cs.cornell.edu/courses/cs641/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "technical-documentation",
+      "name": "technical-documentation",
+      "description": "Write documentation engineers and agents can act on - READMEs, design docs, ADRs, runbooks, references - kept accurate.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/technical-documentation",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "documentation",
+        "readme",
+        "adr",
+        "runbook",
+        "design-docs",
+        "diataxis"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://diataxis.fr/",
+        "https://www.writethedocs.org/guide/",
+        "https://adr.github.io/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "testing-strategy",
+      "name": "testing-strategy",
+      "description": "Choose and design the right tests for a change - risk-based levels, determinism, test data, and CI gates.",
+      "category": "engineering-foundations",
+      "subcategory": null,
+      "path": "skills/engineering-foundations/testing-strategy",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "testing",
+        "quality",
+        "unit-tests",
+        "integration-tests",
+        "property-based",
+        "fuzzing",
+        "flaky-tests"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martinfowler.com/articles/practical-test-pyramid.html",
+        "https://kentcdodds.com/blog/write-tests",
+        "https://go.dev/doc/fuzz/"
+      ],
+      "last_reviewed": "2026-12-16"
+    }
+  ]
+}
