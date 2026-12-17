@@ -7,6 +7,79 @@
   },
   "skills": [
     {
+      "id": "authentication-and-sessions",
+      "name": "authentication-and-sessions",
+      "description": "Authenticate users and services safely - passwords, passkeys, sessions, cookies, JWTs, OAuth/OIDC, and revocation.",
+      "category": "backend-engineering",
+      "subcategory": null,
+      "path": "skills/backend-engineering/authentication-and-sessions",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "backend",
+        "authentication",
+        "sessions",
+        "cookies",
+        "jwt",
+        "oauth",
+        "oidc",
+        "webauthn",
+        "mfa"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+        "https://www.rfc-editor.org/rfc/rfc6749.html",
+        "https://openid.net/specs/openid-connect-core-1_0.html",
+        "https://www.rfc-editor.org/rfc/rfc9700.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "authorization-and-multi-tenancy",
+      "name": "authorization-and-multi-tenancy",
+      "description": "Enforce what an identity may do - RBAC/ABAC/ReBAC, object-level checks, tenant isolation, and admin access with audit.",
+      "category": "backend-engineering",
+      "subcategory": null,
+      "path": "skills/backend-engineering/authorization-and-multi-tenancy",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "backend",
+        "authorization",
+        "multi-tenancy",
+        "rbac",
+        "abac",
+        "rebac",
+        "tenant-isolation",
+        "idor",
+        "audit"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://owasp.org/API-Security/editions/2023/en/0x11-t10/",
+        "https://research.google/pubs/pub48190/",
+        "https://openid.net/specs/openid-connect-core-1_0.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "clean-architecture",
       "name": "clean-architecture",
       "description": "Structure code around boundaries and dependencies that stay testable and cheap to change - without ceremonial layers.",
@@ -916,6 +989,42 @@
         "https://refactoring.com/",
         "https://martinfowler.com/bliki/StranglerFigApplication.html",
         "https://understandlegacycode.com/blog/a-process-to-do-safe-changes-in-a-complex-codebase/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "rest-api-design",
+      "name": "rest-api-design",
+      "description": "Design HTTP APIs that last - resource modelling, status codes, errors, pagination, validation, versioning, and idempotency.",
+      "category": "api-engineering",
+      "subcategory": null,
+      "path": "skills/api-engineering/rest-api-design",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "api",
+        "rest",
+        "http",
+        "openapi",
+        "versioning",
+        "pagination",
+        "idempotency",
+        "errors"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "https://www.rfc-editor.org/rfc/rfc9457.html",
+        "https://spec.openapis.org/oas/latest.html",
+        "https://owasp.org/API-Security/editions/2023/en/0x11-t10/"
       ],
       "last_reviewed": "2026-12-16"
     },
