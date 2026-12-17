@@ -47,6 +47,18 @@ When not to use:
 - Human oversight model (who approves what, response time).
 - Budget: steps, time, tokens, money.
 
+## Workflow
+
+1. Decide whether the task needs an agent or a fixed workflow; prefer the workflow.
+2. Write the task brief, success criteria, and budget (steps, time, cost).
+3. Inventory tools and side effects; draft the permission matrix and approval model.
+4. Implement the bounded loop with checkpointed state and a verifier.
+5. Design tools (narrow, typed, bounded) and the approval UX.
+6. Add memory/context compaction and privacy rules.
+7. Instrument step traces, cost accounting, and an eval harness.
+8. Red-team: injection, forbidden tools, path escapes, runaway loops.
+9. Launch with a human in the loop; widen autonomy only after eval evidence.
+
 ## Architecture
 
 ```text
