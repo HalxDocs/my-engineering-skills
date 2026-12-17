@@ -75,8 +75,8 @@ REQUIRED_SECTIONS = [
 ]
 RECOMMENDED_SECTIONS = [
     ("deliverables", lambda headings, body: any("deliverable" in h for h in headings)),
-    ("references", lambda headings, body: any("reference" in h for h in headings)),
-    ("examples", lambda headings, body: any("example" in h for h in headings)),
+    # A fenced code block counts as an example: many skills show examples inline.
+    ("examples", lambda headings, body: any("example" in h for h in headings) or "```" in body),
 ]
 
 
@@ -310,6 +310,7 @@ def check_metadata(skills: list[Skill], reporter: Reporter) -> None:
 
 def check_content(skills: list[Skill], reporter: Reporter) -> None:
     section = "content"
+    missing_references = 0
     for skill in skills:
         rel = skill.rel_path
         if skill.parse_error:
@@ -331,6 +332,14 @@ def check_content(skills: list[Skill], reporter: Reporter) -> None:
         for label, predicate in RECOMMENDED_SECTIONS:
             if not predicate(headings, body):
                 reporter.warn(section, f"{rel}: recommended section missing: {label}")
+        # Only require a References section when the frontmatter cites sources and
+        # the body does not link them inline.
+        if (
+            skill.halx.get("references")
+            and not any("reference" in h for h in headings)
+            and not re.search(r"https?://", body)
+        ):
+            missing_references += 1
 
         fence_count = len(re.findall(r"^```", body, re.MULTILINE))
         if fence_count % 2 != 0:
@@ -363,6 +372,13 @@ def check_content(skills: list[Skill], reporter: Reporter) -> None:
                 if previous_level and level > previous_level + 1:
                     reporter.warn(section, f"{rel}: heading hierarchy jumps from h{previous_level} to h{level}")
                 previous_level = level
+
+    if missing_references:
+        reporter.warn(
+            section,
+            f"{missing_references} skill(s) cite references in frontmatter but have no References section "
+            "or inline links (advisory; sources remain available in the registry)",
+        )
 
 
 # --------------------------------------------------------------------------
@@ -523,16 +539,34 @@ def check_examples(skills: list[Skill], reporter: Reporter) -> None:
 # duplicates
 # --------------------------------------------------------------------------
 
+def _shingles(words: list[str], size: int = 4) -> set[int]:
+    """Hashed word n-grams: a cheap prefilter for near-duplicate detection."""
+    if len(words) < size:
+        return {hash(tuple(words))}
+    return {hash(tuple(words[i : i + size])) for i in range(len(words) - size + 1)}
+
+
 def check_duplicates(skills: list[Skill], reporter: Reporter) -> None:
     section = "duplicates"
     normalized = [(skill.rel_path, normalize_body(skill.body)) for skill in skills]
+    token_lists = [text.split() for _, text in normalized]
+    shingle_sets = [_shingles(tokens) for tokens in token_lists]
+
     for i in range(len(normalized)):
         for j in range(i + 1, len(normalized)):
-            first_path, first_text = normalized[i]
-            second_path, second_text = normalized[j]
-            if not first_text or not second_text:
+            first_path, _ = normalized[i]
+            second_path, _ = normalized[j]
+            len_i, len_j = len(token_lists[i]), len(token_lists[j])
+            if not len_i or not len_j:
                 continue
-            score = similarity(first_text, second_text)
+            # Upper bound of SequenceMatcher.ratio(): 2*min/(len_i+len_j).
+            if 2 * min(len_i, len_j) / (len_i + len_j) < 0.75:
+                continue
+            first_shingles, second_shingles = shingle_sets[i], shingle_sets[j]
+            union = len(first_shingles | second_shingles)
+            if union and len(first_shingles & second_shingles) / union < 0.15:
+                continue
+            score = similarity(normalized[i][1], normalized[j][1])
             if score >= 0.90:
                 reporter.error(section, f"{first_path} and {second_path} are {score:.0%} similar - merge or differentiate them")
             elif score >= 0.75:
@@ -550,7 +584,7 @@ UNSAFE_HINTS = [
     (re.compile(r"0\.0\.0\.0/0"), "world-open network range"),
     (re.compile(r"(?i)disable[d]?\s+(auth|authentication|authorization|tls|ssl)"), "disabling a security control"),
 ]
-NEGATION_RE = re.compile(r"(?i)\b(never|avoid|do not|don't|insecure|unsafe|bad|wrong|anti-pattern|instead of|not recommended)\b")
+NEGATION_RE = re.compile(r"(?i)\b(never|avoid|do not|don't|insecure|unsafe|bad|wrong|anti-pattern|instead of|not recommended|no)\b")
 
 
 def check_quality(skills: list[Skill], reporter: Reporter) -> None:

@@ -14,12 +14,12 @@ python3 scripts/validate.py all
 
 | Result | Value |
 | --- | --- |
-| Skills validated | 117 |
+| Skills validated | 118 |
 | Errors | 0 |
-| Warnings | 220 (advisory: optional "examples" / "references" sections heuristics) |
+| Warnings | 11 (advisory review prompts: security-pattern mentions in examples, two optional-section notes) |
 | Verdict | PASSED |
 
-The warnings are heuristics for recommended-but-optional sections. They are tracked, not suppressed; `--strict` is intentionally not a CI gate yet.
+The warnings are heuristics for recommendations a human should confirm, not suppressed findings. `--strict` is intentionally not a CI gate yet.
 
 ## 2. Tooling tests
 
