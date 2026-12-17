@@ -1411,6 +1411,41 @@
       "last_reviewed": "2026-12-17"
     },
     {
+      "id": "gcp-and-azure-architecture",
+      "name": "gcp-and-azure-architecture",
+      "description": "Work on GCP or Azure - org hierarchy, identity, networking, compute choices, data services, and provider-specific assumptions.",
+      "category": "cloud-infrastructure",
+      "subcategory": "multi-cloud",
+      "path": "skills/cloud-infrastructure/multi-cloud/gcp-and-azure-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "gcp",
+        "azure",
+        "cloud",
+        "architecture",
+        "iam",
+        "networking",
+        "kubernetes",
+        "cost"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://cloud.google.com/architecture/framework",
+        "https://learn.microsoft.com/en-us/azure/well-architected/",
+        "https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "gitops-and-cicd",
       "name": "gitops-and-cicd",
       "description": "Deliver software safely - CI stages, immutable artifacts, GitOps with Argo CD/Flux, environment promotion, and rollback.",

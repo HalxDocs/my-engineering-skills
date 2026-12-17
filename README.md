@@ -47,7 +47,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**117 skill(s) across 19 domain(s).**
+**118 skill(s) across 19 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
@@ -55,7 +55,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 | Ai Ml Engineering (`ai-ml-engineering`) | 5 |
 | Api Engineering (`api-engineering`) | 2 |
 | Backend Engineering (`backend-engineering`) | 5 |
-| Cloud Infrastructure (`cloud-infrastructure`) | 5 |
+| Cloud Infrastructure (`cloud-infrastructure`) | 6 |
 | Data Engineering (`data-engineering`) | 2 |
 | Databases (`databases`) | 8 |
 | Devops Sre (`devops-sre`) | 4 |
