@@ -43,6 +43,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "agent-memory-systems",
+      "name": "agent-memory-systems",
+      "description": "Give agents memory that helps - scoped stores with provenance and expiry, validated writes, retrieval budgets, poisoning defense, and privacy.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/agent-memory-systems",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "retrieval",
+        "context-management",
+        "privacy",
+        "poisoning",
+        "compaction"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "https://arxiv.org/abs/2309.02427"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "alerting-and-on-call",
       "name": "alerting-and-on-call",
       "description": "Design alerts and on-call that people can sustain - symptom-based paging, burn rates, runbooks, escalation, and postmortems.",
@@ -1858,6 +1892,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "model-routing-and-cost",
+      "name": "model-routing-and-cost",
+      "description": "Choose models per request and control LLM cost - capability tiers, cascades, caching, token budgets, and eval-backed routing.",
+      "category": "ai-ml-engineering",
+      "subcategory": null,
+      "path": "skills/ai-ml-engineering/model-routing-and-cost",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "llm",
+        "model-routing",
+        "cost",
+        "latency",
+        "caching",
+        "token-budget",
+        "fallback"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.anthropic.com/news/prompt-caching",
+        "https://platform.openai.com/docs/guides/prompt-caching",
+        "https://artificialanalysis.ai/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "mongodb",
       "name": "mongodb",
       "description": "Use MongoDB deliberately - document modelling for access patterns, compound indexes, aggregation, transactions, replica sets, sharding, and RBAC.",
@@ -2848,6 +2917,40 @@
         "https://www.sqlite.org/whentouse.html",
         "https://www.sqlite.org/pragma.html",
         "https://www.sqlite.org/lang_transaction.html"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
+      "id": "structured-output-and-tool-calling",
+      "name": "structured-output-and-tool-calling",
+      "description": "Get machine-usable model output - strict schemas, validation, bounded repair, safe tool-call execution, and streaming caveats.",
+      "category": "ai-ml-engineering",
+      "subcategory": null,
+      "path": "skills/ai-ml-engineering/structured-output-and-tool-calling",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "structured-output",
+        "json-schema",
+        "tool-calling",
+        "function-calling",
+        "validation",
+        "streaming"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://json-schema.org/",
+        "https://platform.openai.com/docs/guides/function-calling",
+        "https://docs.anthropic.com/en/docs/build-with-claude/tool-use"
       ],
       "last_reviewed": "2026-12-17"
     },
