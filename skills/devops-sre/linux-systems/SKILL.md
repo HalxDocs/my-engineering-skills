@@ -84,9 +84,9 @@ dmesg -T | tail -50             # kernel messages: OOM, disk errors
 
 ```bash
 ps auxf                        # tree of processes
-pgrep -af <pattern>
-kill -TERM <pid>               # graceful: the default correct first signal
-kill -KILL <pid>               # last resort: no cleanup, no flush
+pgrep -af "$PATTERN"
+kill -TERM "$PID"              # graceful: the default correct first signal
+kill -KILL "$PID"              # last resort: no cleanup, no flush
 journalctl -n 200              # logs around the event
 ```
 
