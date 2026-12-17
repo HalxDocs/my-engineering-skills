@@ -50,7 +50,7 @@ A skill is accepted when it is:
    python3 scripts/validate.py all
    python3 scripts/build_registry.py --check
    python3 scripts/generate_catalog.py --check
-   python3 -m pytest tests/
+   python3 -m unittest discover -s tests -t .
    ```
 
 6. If you changed skill files, regenerate:
