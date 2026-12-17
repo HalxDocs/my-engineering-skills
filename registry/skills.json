@@ -77,6 +77,42 @@
       "last_reviewed": "2026-12-17"
     },
     {
+      "id": "agent-observability",
+      "name": "agent-observability",
+      "description": "See what an agent did and why - step traces, token and tool telemetry, cost attribution, redaction, replay, and safety metrics.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/agent-observability",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "agents",
+        "observability",
+        "tracing",
+        "opentelemetry",
+        "cost",
+        "evals",
+        "replay",
+        "redaction"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+        "https://langfuse.com/docs",
+        "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "alerting-and-on-call",
       "name": "alerting-and-on-call",
       "description": "Design alerts and on-call that people can sustain - symptom-based paging, burn rates, runbooks, escalation, and postmortems.",
@@ -349,6 +385,42 @@
         "https://cloud.google.com/spanner/docs/true-time-external-consistency"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "cloud-iam",
+      "name": "cloud-iam",
+      "description": "Design least-privilege cloud identity - org structure, SSO, workload identity, scoped roles, trust policies, boundaries, and access reviews.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/cloud-iam",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "cloud",
+        "iam",
+        "aws",
+        "gcp",
+        "azure",
+        "least-privilege",
+        "workload-identity",
+        "federation"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+        "https://cloud.google.com/iam/docs/best-practices",
+        "https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "cloud-infrastructure-review",
@@ -1648,6 +1720,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "human-approval-workflows",
+      "name": "human-approval-workflows",
+      "description": "Gate consequential agent actions - informed previews, risk tiers, default-deny timeouts, re-approval on change, audit, and anti-fatigue design.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/human-approval-workflows",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "agents",
+        "approvals",
+        "human-in-the-loop",
+        "permissions",
+        "safety",
+        "audit"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.anthropic.com/engineering/building-effective-agents",
+        "https://genai.owasp.org/llm-top-10/"
+      ],
+      "last_reviewed": "2026-12-17"
+    },
+    {
       "id": "idempotency-and-exactly-once",
       "name": "idempotency-and-exactly-once",
       "description": "Make effects happen once despite retries - idempotency keys, dedupe stores, inbox/outbox, and crash-point reasoning.",
@@ -2855,6 +2960,41 @@
         "https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions"
       ],
       "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "secure-sdlc",
+      "name": "secure-sdlc",
+      "description": "Build security into every phase - requirements, design, code, verification, release, deploy, operate - with evidence, gates, and feedback.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/secure-sdlc",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "sdlc",
+        "threat-modelling",
+        "sast",
+        "dast",
+        "code-review",
+        "supply-chain",
+        "security-champions"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://csrc.nist.gov/pubs/sp/800/218/final",
+        "https://owasp.org/www-project-integration-standards/",
+        "https://martinfowler.com/articles/lean-secure-development.html"
+      ],
+      "last_reviewed": "2026-12-17"
     },
     {
       "id": "security-incident-response",
