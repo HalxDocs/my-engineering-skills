@@ -137,7 +137,7 @@ Rules:
 
 ```bash
 # all goroutine stacks (safe, non-destructive)
-kill -QUIT <pid>          # writes to stderr / container logs
+kill -QUIT "$PID"          # writes to stderr / container logs
 curl -s 'http://admin:6060/debug/pprof/goroutine?debug=2'
 # heap
 curl -s -o heap.out 'http://admin:6060/debug/pprof/heap'
