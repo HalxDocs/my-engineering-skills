@@ -80,6 +80,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "caching-strategies",
+      "name": "caching-strategies",
+      "description": "Cache with a correctness story - layers, patterns, invalidation, stampedes, hot keys, tenant isolation, and metrics.",
+      "category": "backend-engineering",
+      "subcategory": null,
+      "path": "skills/backend-engineering/caching-strategies",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "backend",
+        "caching",
+        "redis",
+        "cdn",
+        "invalidation",
+        "consistency",
+        "performance"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
+        "https://redis.io/docs/latest/develop/reference/eviction/",
+        "https://web.dev/articles/http-cache"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "clean-architecture",
       "name": "clean-architecture",
       "description": "Structure code around boundaries and dependencies that stay testable and cheap to change - without ceremonial layers.",
@@ -961,6 +995,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "rate-limiting-and-backpressure",
+      "name": "rate-limiting-and-backpressure",
+      "description": "Protect services and fairness - token bucket, sliding windows, distributed limits, 429 feedback, bounded queues, and load shedding.",
+      "category": "backend-engineering",
+      "subcategory": null,
+      "path": "skills/backend-engineering/rate-limiting-and-backpressure",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "backend",
+        "rate-limiting",
+        "backpressure",
+        "load-shedding",
+        "token-bucket",
+        "throttling",
+        "resilience",
+        "fairness"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://sre.google/sre-book/handling-overload/",
+        "https://stripe.com/blog/rate-limiters",
+        "https://blog.cloudflare.com/how-to-drop-requests-early/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "refactoring",
       "name": "refactoring",
       "description": "Change code structure safely - characterization tests, small steps, seams, strangler migration, and measured outcomes.",
@@ -1060,6 +1129,40 @@
         "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
         "https://grpc.io/docs/guides/retry/",
         "https://sre.google/sre-book/handling-overload/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "service-boundaries",
+      "name": "service-boundaries",
+      "description": "Decide where to split code - modular monolith vs microservices, bounded contexts, data ownership, and migration.",
+      "category": "backend-engineering",
+      "subcategory": null,
+      "path": "skills/backend-engineering/service-boundaries",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "backend",
+        "architecture",
+        "microservices",
+        "modular-monolith",
+        "bounded-context",
+        "ownership",
+        "ddd"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://martinfowler.com/bliki/MonolithFirst.html",
+        "https://microservices.io/patterns/decomposition/decompose-by-business-capability.html",
+        "https://www.infoq.com/articles/seven-uservices-antipatterns/"
       ],
       "last_reviewed": "2026-12-16"
     },
