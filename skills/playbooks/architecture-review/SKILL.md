@@ -154,3 +154,30 @@ Escalate to the engineering director when the decision owner and reviewers disag
 - Verify conditions before launch (ties into production-readiness-review).
 - Re-review after the first month in production or on material design change.
 - Feed recurring review findings into the authoring guide and standards.
+
+## Verification
+
+- Every review lens was covered or explicitly marked not applicable.
+- The decision and its rationale are recorded in an ADR and committed.
+- Conditions have owners and dates and are tracked.
+- Dissent is recorded, and the decision owner is named.
+- The decision was communicated to the teams affected.
+- A follow-up review is scheduled for conditions or the first month in production.
+
+## Failure Modes and Anti-Patterns
+
+- **Rubber-stamping** because the design is long or the author is senior.
+- **Redesigning in the meeting** instead of asking questions and deciding.
+- **No alternatives** - the first design becomes inevitable.
+- **Architecture astronautics**: complexity without a requirement.
+- **Review by hierarchy** rather than evidence.
+- **Unresolved disagreement without a recorded decision.**
+- **Conditions forgotten** after approval.
+- **Reviewing without the people who will operate the system.**
+- **Treating the ADR as documentation theatre** rather than a decision log.
+
+## Security Considerations
+
+- Design documents and review notes describe weaknesses: restrict access, and never include real credentials, customer data, or unpatched vulnerabilities in shared material.
+- The security reviewer must be independent and able to block; a design touching auth, money, PII, or the public internet needs that review before approval.
+- Accepted risks need a named owner and an expiry date, and must appear in the ADR.

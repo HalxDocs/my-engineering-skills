@@ -194,3 +194,26 @@ Escalate to the data owner on data loss/corruption risk, to the IC if production
 - Update schema documentation and query plans.
 - Add a regression test at the data-access layer for the new shape.
 - Review whether the migration took longer than rehearsed and why.
+
+## Failure Modes and Anti-Patterns
+
+- **DDL without `lock_timeout`** - a blocked migration blocks every query behind it.
+- **Migrations run from every app replica at startup.**
+- **Editing an already-applied migration** (checksum failures, divergent history).
+- **One giant backfill transaction** - locks, bloat, replication lag.
+- **Expand and contract in the same deploy** - old app breaks.
+- **No parity check** before dropping the old shape.
+- **Destructive step without a verified backup and sign-off.**
+- **No rehearsal at production scale** - "it was fast on 1k rows".
+- **Ignoring replication lag during backfill.**
+- **Running during peak traffic** without a reason.
+- **Rollback that was never tested.**
+- **Reading from a replica during cutover** and seeing stale data.
+
+## Security Considerations
+
+- The migration role is least-privilege and separate from the application role; production access is audited and break-glass.
+- Rehearsal snapshots contain production data: anonymize where required, store encrypted, and delete after use.
+- Backups are encrypted and access-controlled - they contain everything.
+- Destructive changes need data-owner approval and must respect retention and deletion obligations.
+- Never paste production rows with PII into tickets, chat, or logs.

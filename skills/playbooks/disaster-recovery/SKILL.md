@@ -181,3 +181,26 @@ Escalate to executives for prolonged outage, confirmed data loss, or ransom deci
 - Fix the gap that made this slow (missing keys, untested runbook, same-region backups).
 - Run a game day: simulate region loss and measure actual RTO.
 - Update RTO/RPO with the business using measured numbers.
+
+## Failure Modes and Anti-Patterns
+
+- **Backups in the same region/account** as the data.
+- **Never restoring until you need to.**
+- **Encryption keys or credentials stored only in the lost region.**
+- **Restoring over the last good copy.**
+- **Split brain**: old primary still writing after a new one is promoted.
+- **Deleting the damaged environment** before evidence is captured.
+- **Hero marathon** - one exhausted engineer holding the whole recovery.
+- **Claiming an RTO** that was never measured.
+- **A DR plan that ignores dependencies** (identity provider, DNS, secret manager, artifact registry).
+- **Testing the backup, not the restore.**
+- **Assuming failover is automatic** when it is not.
+- **No communication**, so stakeholders escalate into the recovery channel.
+
+## Security Considerations
+
+- Backups contain all data and often keys: encrypt them, restrict access, and audit deletion rights.
+- For ransomware, assume credentials are compromised: restore from immutable/offsite copies, rotate credentials, and involve security and legal before any public statement.
+- Verify a restored environment before exposing it - debug endpoints, default credentials, and stale configuration are common after a rushed restore.
+- Customer-data-loss statements are legal communications: counsel reviews them.
+- Keep the DR channel and logs access-controlled; they can contain production data.
