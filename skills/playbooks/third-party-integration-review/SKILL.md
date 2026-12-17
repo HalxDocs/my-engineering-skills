@@ -203,3 +203,13 @@ Escalate to counsel for data residency or contract conflicts, to the security le
 ## Security Considerations
 
 Third-party code and services are outside your trust boundary. Treat vendor responses and webhooks as untrusted input; scope credentials minimally; isolate the SDK in a wrapper module so it can be replaced; audit what data leaves; and monitor for vendor compromise. For browser SDKs, pin versions, use SRI where possible, and assume the script can read anything on the page - never load untrusted third-party JS on pages with secrets.
+
+## Verification
+
+- A forged webhook payload is rejected; a valid one is accepted and deduplicated.
+- Vendor timeout/outage is simulated: fallback or degraded mode behaves as documented.
+- Credentials are scoped, stored in the secret manager, and rotation is tested.
+- DPA and terms are signed before any personal data flows (confirmed with counsel).
+- Cost model reviewed at 3x volume.
+- Exit plan reviewed: export and deletion steps are known.
+- Monitoring shows vendor errors, latency, and webhook failures.

@@ -193,3 +193,12 @@ Escalate to the security lead for critical findings, to the service owner for fi
 ## Security Considerations
 
 Review artifacts (inventory, findings, curl commands) describe exploitable weaknesses: keep them private to the team, use synthetic data, and never paste real tokens or customer records. Share a redacted summary with stakeholders. Fix critical findings before wider distribution of the report.
+
+## Verification
+
+- Every endpoint in the inventory was tested and its matrix row completed.
+- Each finding is reproducible with the documented request and synthetic data.
+- Fixed findings were retested with the same method and now fail closed.
+- No Critical or High finding remains open without a written risk acceptance.
+- Rate limits and body limits were exercised, not just read.
+- Scanner findings were triaged (reproduced or dismissed with evidence).

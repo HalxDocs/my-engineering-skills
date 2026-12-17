@@ -178,3 +178,12 @@ Escalate to the on-call lead for readiness disputes, to the manager for access o
 - Do not share credentials; each responder uses their own identity.
 - Incident channels may contain sensitive data - follow handling rules.
 - Test pager/phone security (MFA) - a compromised pager account is a response outage.
+
+## Verification
+
+- Every access item was used successfully at least once (dashboard opened, staging rollback executed, read-only query run).
+- Shadow and reverse-shadow debriefs are recorded.
+- Readiness criteria are signed by the buddy and on-call lead.
+- The first primary shifts had a reachable secondary.
+- The 30-day review shows page volume within budget and no unresolved stress signals.
+- Runbook gaps found during shadowing are fixed or ticketed.
