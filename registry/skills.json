@@ -102,6 +102,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "consistency-models",
+      "name": "consistency-models",
+      "description": "Choose the right consistency contract per operation - linearizable, causal, session guarantees, or eventual - and test it.",
+      "category": "distributed-systems",
+      "subcategory": null,
+      "path": "skills/distributed-systems/consistency-models",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "distributed-systems",
+        "consistency",
+        "linearizability",
+        "cap",
+        "pacelc",
+        "crdt",
+        "replication",
+        "isolation"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://jepsen.io/consistency",
+        "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
+        "https://www.microsoft.com/en-us/research/publication/replicated-data-consistency-explained-through-baseball/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "context-engineering",
       "name": "context-engineering",
       "description": "Curate the context an AI agent needs - task briefs, repo maps, constraints, examples, and handoffs - within a budget.",
