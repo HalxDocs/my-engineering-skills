@@ -1271,6 +1271,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "secrets-management",
+      "name": "secrets-management",
+      "description": "Keep credentials out of code, logs, and artifacts - secret managers, workload identity, rotation, leak response, and scanning.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/secrets-management",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "secrets",
+        "vault",
+        "kms",
+        "rotation",
+        "leak-response",
+        "supply-chain",
+        "ci-cd"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+        "https://developer.hashicorp.com/vault/docs",
+        "https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "service-boundaries",
       "name": "service-boundaries",
       "description": "Decide where to split code - modular monolith vs microservices, bounded contexts, data ownership, and migration.",
@@ -1438,6 +1473,39 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "threat-modelling",
+      "name": "threat-modelling",
+      "description": "Find design-level security problems early - data-flow diagrams, trust boundaries, STRIDE, risk ranking, and tracked mitigations.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/threat-modelling",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "threat-modelling",
+        "stride",
+        "privacy",
+        "risk",
+        "secure-design"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://owasp.org/www-community/Threat_Modeling",
+        "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats",
+        "https://www.ncsc.gov.uk/collection/risk-management"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "transactions-and-isolation",
       "name": "transactions-and-isolation",
       "description": "Reason about ACID and isolation - MVCC snapshots, anomaly tables, locking, deadlocks, serialization retries, and optimistic concurrency.",
@@ -1469,6 +1537,43 @@
         "https://www.postgresql.org/docs/current/transaction-iso.html",
         "https://www.postgresql.org/docs/current/explicit-locking.html",
         "https://jepsen.io/consistency"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "web-application-security",
+      "name": "web-application-security",
+      "description": "Defend web apps and APIs against the OWASP Top 10 - access control, injection, XSS, CSRF, SSRF, headers, uploads, and logging.",
+      "category": "security-engineering",
+      "subcategory": null,
+      "path": "skills/security-engineering/web-application-security",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "security",
+        "owasp",
+        "web",
+        "api",
+        "xss",
+        "csrf",
+        "ssrf",
+        "injection",
+        "access-control",
+        "headers"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://owasp.org/Top10/",
+        "https://owasp.org/API-Security/editions/2023/en/0x11-t10/",
+        "https://cheatsheetseries.owasp.org/"
       ],
       "last_reviewed": "2026-12-16"
     }

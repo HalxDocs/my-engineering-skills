@@ -47,7 +47,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 ## Skill Catalogue
 
 <!-- catalog:start -->
-**43 skill(s) across 8 domain(s).**
+**46 skill(s) across 9 domain(s).**
 
 | Domain | Skills |
 | --- | --- |
@@ -59,6 +59,7 @@ The installer never overwrites existing skills unless `--force` is given, record
 | Engineering Foundations (`engineering-foundations`) | 10 |
 | Observability (`observability`) | 1 |
 | Programming Languages (`programming-languages`) | 11 |
+| Security Engineering (`security-engineering`) | 3 |
 
 Browse the full catalogue in [docs/SKILL_CATALOG.md](docs/SKILL_CATALOG.md) or filter the machine-readable [registry/skills.json](registry/skills.json).
 <!-- catalog:end -->
