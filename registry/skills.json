@@ -7,6 +7,42 @@
   },
   "skills": [
     {
+      "id": "agent-engineering",
+      "name": "agent-engineering",
+      "description": "Build agents that are bounded and debuggable - tool design, permission boundaries, approvals, memory, checkpoints, evals, and MCP.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/agent-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "agents",
+        "tool-calling",
+        "permissions",
+        "human-in-the-loop",
+        "memory",
+        "mcp",
+        "observability",
+        "evals"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://modelcontextprotocol.io/",
+        "https://www.anthropic.com/engineering/building-effective-agents",
+        "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "alerting-and-on-call",
       "name": "alerting-and-on-call",
       "description": "Design alerts and on-call that people can sustain - symptom-based paging, burn rates, runbooks, escalation, and postmortems.",
@@ -1100,6 +1136,42 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "llm-application-engineering",
+      "name": "llm-application-engineering",
+      "description": "Build LLM features that are reliable and evaluated - structured output, RAG, guardrails, caching, cost, and regression tests.",
+      "category": "ai-ml-engineering",
+      "subcategory": null,
+      "path": "skills/ai-ml-engineering/llm-application-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "llm",
+        "rag",
+        "structured-output",
+        "evals",
+        "embeddings",
+        "vector-search",
+        "cost",
+        "latency"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://platform.openai.com/docs/guides/structured-outputs",
+        "https://docs.anthropic.com/en/docs/build-with-claude",
+        "https://www.promptingguide.ai/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "messaging-patterns",
       "name": "messaging-patterns",
       "description": "Pick and implement messaging patterns - queues, pub/sub, logs, outbox, inbox, sagas, DLQ - with explicit semantics.",
@@ -1237,6 +1309,41 @@
         "https://www.postgresql.org/docs/current/",
         "https://wiki.postgresql.org/wiki/Don%27t_Do_This",
         "https://www.postgresql.org/docs/current/runtime-config-resource.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "prompt-injection-defense",
+      "name": "prompt-injection-defense",
+      "description": "Defend agents and LLM apps from injected instructions in web pages, files, tools, RAG docs, and memory - by architecture, not prompts.",
+      "category": "agent-engineering",
+      "subcategory": null,
+      "path": "skills/agent-engineering/prompt-injection-defense",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "ai",
+        "security",
+        "prompt-injection",
+        "agents",
+        "rag",
+        "tool-use",
+        "exfiltration",
+        "llm-top-10"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://genai.owasp.org/llm-top-10/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://arxiv.org/abs/2302.12173"
       ],
       "last_reviewed": "2026-12-16"
     },
