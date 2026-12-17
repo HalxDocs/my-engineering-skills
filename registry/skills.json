@@ -1687,6 +1687,42 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "python-engineering",
+      "name": "python-engineering",
+      "description": "Write production Python - pyproject packaging, typing, dataclasses, errors, async vs threads, pytest, ruff, and security traps.",
+      "category": "programming-languages",
+      "subcategory": "python",
+      "path": "skills/programming-languages/python/python-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "python",
+      "tags": [
+        "python",
+        "typing",
+        "packaging",
+        "pytest",
+        "asyncio",
+        "dataclasses",
+        "ruff",
+        "security"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://docs.python.org/3/",
+        "https://packaging.python.org/en/latest/",
+        "https://docs.astral.sh/ruff/",
+        "https://mypy.readthedocs.io/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "rate-limiting-and-backpressure",
       "name": "rate-limiting-and-backpressure",
       "description": "Protect services and fairness - token bucket, sliding windows, distributed limits, 429 feedback, bounded queues, and load shedding.",
@@ -1752,6 +1788,41 @@
         "https://react.dev/learn",
         "https://react.dev/reference/rules",
         "https://www.w3.org/WAI/ARIA/apg/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "redis",
+      "name": "redis",
+      "description": "Operate Redis correctly - data structures, TTLs, eviction, persistence, replication, cluster, locks with fencing, and memory limits.",
+      "category": "databases",
+      "subcategory": "redis",
+      "path": "skills/databases/redis/redis-operations",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "redis",
+        "cache",
+        "data-structures",
+        "persistence",
+        "replication",
+        "cluster",
+        "rate-limiting",
+        "locks"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://redis.io/docs/latest/",
+        "https://redis.io/docs/latest/develop/use/keyspace/",
+        "https://raft.github.io/"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -2158,6 +2229,40 @@
         "https://diataxis.fr/",
         "https://www.writethedocs.org/guide/",
         "https://adr.github.io/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "technical-leadership",
+      "name": "technical-leadership",
+      "description": "Lead engineers and technical direction - strategy, decision records, delegation, review culture, growth, and outcome metrics.",
+      "category": "engineering-leadership",
+      "subcategory": null,
+      "path": "skills/engineering-leadership/technical-leadership",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "leadership",
+        "strategy",
+        "staff-engineer",
+        "mentorship",
+        "decision-making",
+        "delegation",
+        "engineering-management"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://staffeng.com/",
+        "https://www.oreilly.com/library/view/the-managers-path/9781491973882/",
+        "https://rework.withgoogle.com/print/guides/5721312655835136/"
       ],
       "last_reviewed": "2026-12-16"
     },
