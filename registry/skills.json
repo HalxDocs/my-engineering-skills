@@ -484,6 +484,41 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "data-deletion-and-retention",
+      "name": "data-deletion-and-retention",
+      "description": "Delete and retain data responsibly - map every copy, honor holds and requests, purge replicas/caches/logs/backups, verify, and keep an audit trail.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/data-deletion-and-retention",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "privacy",
+        "data-retention",
+        "deletion",
+        "gdpr",
+        "backups",
+        "audit",
+        "crypto-shredding"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://gdpr-info.eu/art-17-gdpr/",
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-erasure/",
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "database-migration",
       "name": "database-migration",
       "description": "Change production data safely - expand/contract, batched backfills, lock analysis, tested rollback, and zero-downtime cutover.",
@@ -547,6 +582,41 @@
         "https://git-scm.com/docs/git-bisect",
         "https://go.dev/blog/pprof",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Debugging"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "dependency-vulnerability-response",
+      "name": "dependency-vulnerability-response",
+      "description": "Triage and fix a dependency advisory - exposure assessment, severity SLAs, patching, mitigation, verification, and compromise response.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/dependency-vulnerability-response",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "security",
+        "dependencies",
+        "cve",
+        "sbom",
+        "patching",
+        "supply-chain",
+        "incident"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://osv.dev/",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "https://slsa.dev/"
       ],
       "last_reviewed": "2026-12-16"
     },
@@ -1375,6 +1445,39 @@
         "https://martin.kleppmann.com/2017/02/28/how-to-do-distributed-consistency.html",
         "https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/",
         "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "performance-investigation",
+      "name": "performance-investigation",
+      "description": "Diagnose a performance problem with evidence - baseline, segment, localize the bottleneck, fix it, and prove the improvement.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/performance-investigation",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "performance",
+        "latency",
+        "profiling",
+        "load-testing",
+        "capacity",
+        "regression"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.brendangregg.com/usemethod.html",
+        "https://sre.google/sre-book/monitoring-distributed-systems/"
       ],
       "last_reviewed": "2026-12-16"
     },
