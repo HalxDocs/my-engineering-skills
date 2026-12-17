@@ -44,7 +44,7 @@ When not to use:
 - Actors: users, admins, services, third parties, attackers (external, insider, compromised dependency, malicious tenant).
 - Entry points and deployment environment.
 
-## Method
+## Workflow: Threat Modelling Method
 
 ### 1. Scope and diagram
 
