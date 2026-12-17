@@ -183,3 +183,11 @@ Escalate to the engineering manager when actions cannot be staffed, to the archi
 ## Security Considerations
 
 The document may contain sensitive architecture, customer impact, and attacker details: share a redacted version broadly, keep the detailed one with the incident team. For security incidents, the security-incident-response report is the primary record; this review covers the technical/operational lessons. Never include credentials, exploit details, or unpatched weaknesses in public postmortems.
+
+## Verification
+
+- The postmortem exists for every SEV1/2 within the deadline.
+- The timeline is sourced from logs/deploys/chat, not memory.
+- Action items are specific, owned, dated, and ticketed.
+- A 30-day follow-up confirmed completion or re-opened the analysis.
+- No customer data or secrets in the shared version.

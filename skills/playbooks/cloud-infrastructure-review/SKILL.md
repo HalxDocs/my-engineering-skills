@@ -195,3 +195,13 @@ Escalate public exposure and credential compromise to `security-incident-respons
 ## Security Considerations
 
 This review is a security activity: the report itself enumerates weaknesses. Restrict distribution, redact account ids/keys where possible, and track findings privately until fixed. Identity findings can be immediately exploitable - treat them like vulnerabilities with the same disclosure discipline.
+
+## Verification
+
+- Each finding is reproducible with a query, console check, or CLI command.
+- Public exposure findings were retested after the fix (port closed, bucket private).
+- IAM wildcards and long-lived keys were removed or accepted with an owner and expiry.
+- Logging/detection alerts were tested (a synthetic event produced an alert).
+- Backup restore was demonstrated, not just configured.
+- Cost actions are reflected in the next billing period.
+- Automated guardrails (Config/policy) prevent the same regression.
