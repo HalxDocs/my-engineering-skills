@@ -861,6 +861,70 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "engineering-onboarding",
+      "name": "engineering-onboarding",
+      "description": "Ramp a new engineer in weeks - verified environment setup, shipped first change, 30/60/90 milestones, buddy system, and feedback loops.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/engineering-onboarding",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "onboarding",
+        "ramp-up",
+        "mentorship",
+        "developer-experience",
+        "documentation"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.recurse.com/manual",
+        "https://handbook.gitlab.com/handbook/engineering/onboarding/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "engineering-research",
+      "name": "engineering-research",
+      "description": "Answer an engineering question with traceable evidence - precise question, primary sources, reproducible experiments, evidence table, and confidence.",
+      "category": "engineering-research",
+      "subcategory": null,
+      "path": "skills/engineering-research/engineering-research",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "research",
+        "evidence",
+        "sources",
+        "benchmarks",
+        "decision-making",
+        "citations"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.rfc-editor.org/",
+        "https://sre.google/books/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "engineering-workflow",
       "name": "engineering-workflow",
       "description": "Run an engineering task end-to-end with evidence - clarify, investigate, plan, implement, verify, review, and report.",
@@ -1477,6 +1541,39 @@
         "https://platform.openai.com/docs/guides/structured-outputs",
         "https://docs.anthropic.com/en/docs/build-with-claude",
         "https://www.promptingguide.ai/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "major-version-upgrade",
+      "name": "major-version-upgrade",
+      "description": "Upgrade a runtime, framework, or database major version safely - breaking-change inventory, test hardening, staged rollout, rollback, and deprecation cleanup.",
+      "category": "playbooks",
+      "subcategory": null,
+      "path": "skills/playbooks/major-version-upgrade",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "playbook",
+        "upgrade",
+        "migration",
+        "dependencies",
+        "runtime",
+        "database",
+        "breaking-changes"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://endoflife.date/",
+        "https://kubernetes.io/releases/"
       ],
       "last_reviewed": "2026-12-16"
     },
