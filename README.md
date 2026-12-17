@@ -20,7 +20,7 @@ It is not a prompt pack. Every skill is expected to survive the question a serio
 - Not a replacement for language documentation, a security review, or engineering judgment.
 - Not a single framework you must adopt wholesale. Each skill is independently useful.
 
-## Quick Start
+## How to Use
 
 The canonical skills live under `skills/`. Install them into the discovery path of your agent:
 
@@ -43,6 +43,42 @@ The canonical skills live under `skills/`. Install them into the discovery path 
 ```
 
 The installer never overwrites existing skills unless `--force` is given, records what it owns in a manifest, and can uninstall only its own files. See [docs/INSTALLATION.md](docs/INSTALLATION.md), [docs/OPENCODE_SETUP.md](docs/OPENCODE_SETUP.md), and [docs/HERMES_SETUP.md](docs/HERMES_SETUP.md).
+
+### Or point the agent at the checkout (no copying)
+
+```jsonc
+// opencode.jsonc
+{ "skills": ["/absolute/path/to/my-engineering-skills/skills"] }
+```
+
+```yaml
+# ~/.hermes/config.yaml
+skills:
+  external_dirs:
+    - /absolute/path/to/my-engineering-skills/skills
+```
+
+### Or copy a single skill
+
+```bash
+cp -R skills/programming-languages/go/go-concurrency .opencode/skills/
+```
+
+Copy the whole directory (not just `SKILL.md`) so reference files travel with it.
+
+### Then
+
+1. Restart or reload your agent.
+2. Describe your task in normal language - the agent sees each skill's name and description and loads the matching skill on demand (progressive disclosure; it does not load the whole library).
+3. To force a skill: *"Use the code-review skill on this PR."*
+
+### Verify
+
+```bash
+find .opencode/skills -name SKILL.md | sort   # files are where the agent looks
+```
+
+Then ask the agent: *"List the skills you can use, then load engineering-workflow."* If a skill does not appear, check the discovery path, that the file is named exactly `SKILL.md`, and that its frontmatter has a `description`.
 
 ## Skill Catalogue
 
@@ -105,11 +141,16 @@ Validation is necessary, not sufficient. [docs/QUALITY_MODEL.md](docs/QUALITY_MO
 
 ## Compatibility
 
+The skills are **not tied to any one agent**. They use the portable Agent Skills format (`SKILL.md` + YAML frontmatter + adjacent files), so any agent that discovers skills that way can use them. Agent-specific metadata is optional and never required.
+
 | Environment | Status | Notes |
 | --- | --- | --- |
-| OpenCode | Primary | Discovers `SKILL.md` in `.opencode/skills`, `~/.config/opencode/skills`, and `.agents` / `.claude` compatibility paths. |
-| Hermes Agent | Primary | Uses `~/.hermes/skills/` or configured `skills.external_dirs`. |
-| Other Agent Skills-compatible agents | Secondary | The core frontmatter stays portable; agent-specific metadata is optional. |
+| OpenCode | Primary, documented | Discovers `SKILL.md` in `.opencode/skills`, `~/.config/opencode/skills`, and `.agents` / `.claude` compatibility paths. |
+| Hermes Agent | Primary, documented | Uses `~/.hermes/skills/` or configured `skills.external_dirs`. |
+| Other Agent Skills-compatible agents | Secondary | The portable frontmatter and layout are designed to work; behaviour depends on the host agent's discovery rules, which this project does not control. |
+| Agents without a skills system | Manual | Point the agent at the `SKILL.md` file, paste it into context, or read it yourself - the content is plain Markdown. |
+
+Check your agent's documentation for its discovery paths and frontmatter limits before assuming a skill will load.
 
 ## Contributing
 
