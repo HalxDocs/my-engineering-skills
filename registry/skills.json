@@ -519,6 +519,42 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "data-pipelines",
+      "name": "data-pipelines",
+      "description": "Build batch and streaming data pipelines - ingestion, idempotent transforms, orchestration, data quality, backfills, lineage, and PII.",
+      "category": "data-engineering",
+      "subcategory": null,
+      "path": "skills/data-engineering/data-pipelines",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "data-engineering",
+        "etl",
+        "elt",
+        "airflow",
+        "dbt",
+        "kafka",
+        "data-quality",
+        "lineage",
+        "warehouse"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.getdbt.com/analytics-engineering/",
+        "https://airflow.apache.org/docs/",
+        "https://docs.databricks.com/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "database-migration",
       "name": "database-migration",
       "description": "Change production data safely - expand/contract, batched backfills, lock analysis, tested rollback, and zero-downtime cutover.",
@@ -1686,6 +1722,40 @@
       "last_reviewed": "2026-12-16"
     },
     {
+      "id": "react-frontend-architecture",
+      "name": "react-frontend-architecture",
+      "description": "Architect React apps - component boundaries, state taxonomy, data fetching, effects, rendering performance, accessibility, and security.",
+      "category": "frontend-engineering",
+      "subcategory": null,
+      "path": "skills/frontend-engineering/react-frontend-architecture",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": null,
+      "tags": [
+        "frontend",
+        "react",
+        "typescript",
+        "state-management",
+        "accessibility",
+        "performance",
+        "xss"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://react.dev/learn",
+        "https://react.dev/reference/rules",
+        "https://www.w3.org/WAI/ARIA/apg/"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
       "id": "refactoring",
       "name": "refactoring",
       "description": "Change code structure safely - characterization tests, small steps, seams, strangler migration, and measured outcomes.",
@@ -2190,6 +2260,40 @@
         "https://www.postgresql.org/docs/current/transaction-iso.html",
         "https://www.postgresql.org/docs/current/explicit-locking.html",
         "https://jepsen.io/consistency"
+      ],
+      "last_reviewed": "2026-12-16"
+    },
+    {
+      "id": "typescript-engineering",
+      "name": "typescript-engineering",
+      "description": "Write production TypeScript - strict config, discriminated unions, branded IDs, runtime validation, async safety, and tooling gates.",
+      "category": "programming-languages",
+      "subcategory": "typescript",
+      "path": "skills/programming-languages/typescript/typescript-engineering",
+      "version": "0.1.0",
+      "maturity": "reviewed",
+      "language": "typescript",
+      "tags": [
+        "typescript",
+        "types",
+        "strict-mode",
+        "validation",
+        "generics",
+        "eslint",
+        "testing"
+      ],
+      "agents": [
+        "opencode",
+        "hermes",
+        "agent-skills"
+      ],
+      "files": [
+        "SKILL.md"
+      ],
+      "references": [
+        "https://www.typescriptlang.org/docs/handbook/intro.html",
+        "https://www.typescriptlang.org/tsconfig/",
+        "https://typescript-eslint.io/rules/"
       ],
       "last_reviewed": "2026-12-16"
     },
